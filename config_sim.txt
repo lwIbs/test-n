@@ -1,0 +1,6238 @@
+#
+# Automatically generated file; DO NOT EDIT.
+# Linux/arm64 4.19.152 Kernel Configuration
+# Compiler: clang version 10.0.5 for Android NDK
+# General setup
+# IRQ subsystem
+# Timers subsystem
+# CPU/Task time and stats accounting
+# RCU Subsystem
+# Scheduler features
+# Kernel Performance Events And Counters
+# Platform selection
+# Bus support
+# PCI controller drivers
+# Cadence PCIe controllers support
+# DesignWare PCI Core Support
+# PCI Endpoint
+# PCI switch controller drivers
+# Kernel Features
+# ARM errata workarounds via the alternatives framework
+# ARMv8.1 architectural features
+# ARMv8.2 architectural features
+# Boot options
+# Power management options
+# CPU Power Management
+# CPU Idle
+# ARM CPU Idle Drivers
+# CPU Frequency scaling
+# CPU frequency scaling drivers
+# Firmware Drivers
+# Tegra firmware driver
+# General architecture-dependent options
+# GCOV-based kernel profiling
+# Partition Types
+# IO Schedulers
+# Executable file formats
+# Memory Management options
+# Networking options
+# Core Netfilter Configuration
+# Xtables combined modules
+# Xtables targets
+# Xtables matches
+# IP: Netfilter Configuration
+# IPv6: Netfilter Configuration
+# Queueing/Scheduling
+# Classification
+# Network testing
+# Bluetooth device drivers
+# Device Drivers
+# Generic Driver Options
+# Firmware loader
+# Default contiguous memory area size:
+# Bus devices
+# MHI controllers
+# MHI device support
+# NVME Support
+# Misc devices
+# EEPROM support
+# Texas Instruments shared transport line discipline
+# Intel MIC & related support
+# Intel MIC Bus Driver
+# SCIF Bus Driver
+# VOP Bus Driver
+# Intel MIC Host Driver
+# Intel MIC Card Driver
+# SCIF Driver
+# Intel MIC Coprocessor State Management (COSM) Drivers
+# VOP Driver
+# SCSI device support
+# SCSI support type (disk, tape, CD-ROM)
+# SCSI Transports
+# IEEE 1394 (FireWire) support
+# CAIF transport drivers
+# Distributed Switch Architecture drivers
+# MII PHY device drivers
+# Enable WiMAX (Networking options) to see the WiMAX drivers
+# Input device support
+# Userland interfaces
+# Input Device Drivers
+# Hardware I/O ports
+# Character devices
+# Serial drivers
+# Non-8250 serial port support
+# PCMCIA character devices
+# Diag Support
+# I2C support
+# Multiplexer I2C Chip support
+# I2C Hardware Bus support
+# PC SMBus host controller drivers
+# I2C system bus drivers (mostly embedded / system-on-chip)
+# External I2C/SMBus adapter drivers
+# Other I2C/SMBus bus drivers
+# SPI Master Controller Drivers
+# SPI Protocol Masters
+# PPS clients support
+# PPS generators support
+# PTP clock support
+# Enable PHYLIB and NETWORK_PHY_TIMESTAMPING to see the additional clocks.
+# Memory mapped GPIO drivers
+# I2C GPIO expanders
+# MFD GPIO expanders
+# PCI GPIO expanders
+# SPI GPIO expanders
+# USB GPIO expanders
+# Qualcomm Technologies, Inc. Charger and Fuel Gauge support
+# Native drivers
+# ACPI INT340X thermal drivers
+# Qualcomm thermal drivers
+# Multifunction device drivers
+# Multimedia core support
+# Media drivers
+# Webcam devices
+# Analog/digital TV USB devices
+# Digital TV USB devices
+# Webcam, TV (analog/digital) USB devices
+# Qualcomm Technologies, Inc. Demux device config
+# Supported MMC/SDIO adapters
+# Texas Instruments WL128x FM driver (ST based)
+# Media ancillary drivers (tuners, sensors, i2c, spi, frontends)
+# Audio decoders, processors and mixers
+# RDS decoders
+# Video decoders
+# Video and audio decoders
+# Video encoders
+# Camera sensor devices
+# Flash devices
+# Video improvement chips
+# Audio/Video compression chips
+# SDR tuner chips
+# Miscellaneous helper chips
+# Sensors used on soc_camera driver
+# Media SPI Adapters
+# Multistandard (satellite) frontends
+# Multistandard (cable + terrestrial) frontends
+# DVB-S (satellite) frontends
+# DVB-T (terrestrial) frontends
+# DVB-C (cable) frontends
+# ATSC (North American/Korean Terrestrial/Cable DTV) frontends
+# ISDB-T (terrestrial) frontends
+# ISDB-S (satellite) & ISDB-T (terrestrial) frontends
+# Digital terrestrial only tuners/PLL
+# SEC control devices for DVB-S
+# Common Interface (EN50221) controller drivers
+# Tools to develop new frontends
+# Graphics support
+# I2C encoder or helper chips
+# ACP (Audio CoProcessor) Configuration
+# AMD Library routines
+# Display Panels
+# Display Interface Bridges
+# Frame buffer Devices
+# Frame buffer hardware drivers
+# Console display driver support
+# HD-Audio
+# SoC Audio for Freescale CPUs
+# Common SoC Audio options for Freescale CPUs:
+# STMicroelectronics STM32 SOC audio support
+# CODEC drivers
+# HID support
+# Special HID drivers
+# USB HID support
+# I2C HID support
+# Miscellaneous USB options
+# USB Host Controller Drivers
+# USB Device Class drivers
+# NOTE: USB_STORAGE depends on SCSI but BLK_DEV_SD may
+# also be needed; see USB_STORAGE Help for more info
+# USB Imaging devices
+# Platform Glue Driver Support
+# USB port drivers
+# USB Miscellaneous drivers
+# USB Physical Layer drivers
+# USB Peripheral Controller
+# USB Type-C Multiplexer/DeMultiplexer Switch support
+# USB Type-C Alternate Mode drivers
+# USB Power Delivery
+# MMC/SD/SDIO Host Controller Drivers
+# LED drivers
+# LED driver for blink(1) USB RGB LED is under Special HID drivers (HID_THINGM)
+# LED Triggers
+# iptables trigger is under Netfilter config (LED target)
+# RTC interfaces
+# I2C RTC drivers
+# SPI RTC drivers
+# SPI and I2C RTC drivers
+# Platform RTC drivers
+# on-CPU RTC drivers
+# HID Sensor RTC drivers
+# DMA Devices
+# DMA Clients
+# DMABUF options
+# Microsoft Hyper-V guest support
+# Transport drivers
+# Protocol drivers
+# Client and Server drivers
+# IIO staging drivers
+# Accelerometers
+# Analog to digital converters
+# Analog digital bi-direction converters
+# Capacitance to digital converters
+# Direct Digital Synthesis
+# Network Analyzer, Impedance Converters
+# Active energy metering IC
+# Resolver to digital converters
+# Speakup console speech
+# Android
+# Gasket devices
+# Qualcomm technologies inc. MSM specific device drivers
+# Common Clock Framework
+# Clock Source drivers
+# Generic IOMMU Pagetable Support
+# Remoteproc drivers
+# Rpmsg drivers
+# SOC (System On Chip) specific Drivers
+# Amlogic SoC drivers
+# Broadcom SoC drivers
+# NXP/Freescale QorIQ SoC drivers
+# i.MX SoC drivers
+# Qualcomm SoC drivers
+# Xilinx SoC drivers
+# DEVFREQ Governors
+# DEVFREQ Drivers
+# Extcon Device Drivers
+# Analog Front Ends
+# Amplifiers
+# Chemical Sensors
+# Hid Sensor IIO Common
+# SSP Sensor Common
+# Counters
+# Digital to analog converters
+# IIO dummy driver
+# Frequency Synthesizers DDS/PLL
+# Clock Generator/Distribution
+# Phase-Locked Loop (PLL) frequency synthesizers
+# Digital gyroscope sensors
+# Health Sensors
+# Heart Rate Monitors
+# Humidity sensors
+# Inertial measurement units
+# Light sensors
+# Magnetometer sensors
+# Multiplexers
+# Inclinometer sensors
+# Digital potentiometers
+# Digital potentiostats
+# Pressure sensors
+# Lightning sensors
+# Proximity and distance sensors
+# Temperature sensors
+# IRQ chip support
+# PHY Subsystem
+# Performance monitor support
+# HW tracing support
+# BBK FINGERPRINT support
+# Pem Drivers
+# File systems
+# Caches
+# CD-ROM/DVD Filesystems
+# DOS/FAT/NT Filesystems
+# Pseudo filesystems
+# Security options
+# Kernel hardening options
+# Memory initialization
+# Crypto core or helper
+# Authenticated Encryption with Associated Data
+# Block modes
+# Hash modes
+# Digest
+# Ciphers
+# Compression
+# Random Number Generation
+# Certificates for signature checking
+# Library routines
+# Kernel hacking
+# printk and dmesg options
+# Compile-time checks and compiler options
+# Memory Debugging
+# Debug Lockups and Hangs
+# Lock Debugging (spinlocks, mutexes, etc...)
+# RCU Debugging
+
+64BIT=y
+ADVISE_SYSCALLS=y
+AIO=y
+ALLOW_DEV_COREDUMP=y
+ANDROID=y
+ANDROID_
+  BINDERFS=y
+  BINDER_
+    DEVICES="binder,hwbinder,vndbinder"
+    IPC=y
+    # IPC_SELFTEST is not set
+  PARANOID_NETWORK=y
+  # VSOC is not set
+APP_LINK=y
+ARCH_
+  CLOCKSOURCE_DATA=y
+  DMA_ADDR_T_64BIT=y
+  ENABLE_
+    MEMORY_
+      HOTPLUG=y
+      HOTREMOVE=y
+  FLATMEM_ENABLE=y
+  HAS_
+    CACHE_LINE_SIZE=y
+    DEBUG_VIRTUAL=y
+    DEVMEM_IS_ALLOWED=y
+    ELF_RANDOMIZE=y
+    FAST_MULTIPLIER=y
+    FORTIFY_SOURCE=y
+    GCOV_PROFILE_ALL=y
+    GIGANTIC_PAGE=y
+    HOLES_MEMORYMODEL=y
+    KCOV=y
+    MEMBARRIER_SYNC_CORE=y
+    PTE_SPECIAL=y
+    RELR=y
+    SET_MEMORY=y
+    SG_CHAIN=y
+    STRICT_
+      KERNEL_RWX=y
+      MODULE_RWX=y
+    SYSCALL_WRAPPER=y
+    TICK_BROADCAST=y
+    UBSAN_SANITIZE_ALL=y
+  HAVE_NMI_SAFE_CMPXCHG=y
+  HIBERNATION_POSSIBLE=y
+  KONA=y
+  MMAP_
+    RND_
+      BITS=18
+      BITS_
+        MAX=24
+        MIN=18
+      COMPAT_
+        BITS=11
+        BITS_
+          MAX=16
+          MIN=11
+  NR_GPIO=1280
+  PROC_KCORE_TEXT=y
+  QCOM=y
+  SELECT_MEMORY_MODEL=y
+  SPARSEMEM_
+    DEFAULT=y
+    ENABLE=y
+  SUPPORTS_
+    ATOMIC_RMW=y
+    DEBUG_PAGEALLOC=y
+    INT128=y
+    LTO_CLANG=y
+    MEMORY_FAILURE=y
+    NUMA_BALANCING=y
+    SHADOW_CALL_STACK=y
+    SPECULATIVE_PAGE_FAULT=y
+    THINLTO=y
+    UPROBES=y
+  SUSPEND_POSSIBLE=y
+  USE_
+    CMPXCHG_LOCKREF=y
+    QUEUED_
+      RWLOCKS=y
+      SPINLOCKS=y
+  WANT_
+    COMPAT_IPC_PARSE_VERSION=y
+    FRAME_POINTERS=y
+    HUGE_PMD_SHARE=y
+  # ACTIONS is not set
+  # ALPINE is not set
+  # BCM2835 is not set
+  # BCM_IPROC is not set
+  # BENGAL is not set
+  # BERLIN is not set
+  # BRCMSTB is not set
+  # EXYNOS is not set
+  # HISI is not set
+  # K3 is not set
+  # LAGOON is not set
+  # LAYERSCAPE is not set
+  # LG1K is not set
+  # LITO is not set
+  # MEDIATEK is not set
+  # MESON is not set
+  # MVEBU is not set
+  # REALTEK is not set
+  # RENESAS is not set
+  # ROCKCHIP is not set
+  # SCUBA is not set
+  # SDM660 is not set
+  # SEATTLE is not set
+  # SPRD is not set
+  # STRATIX10 is not set
+  # SUNXI is not set
+  # SYNQUACER is not set
+  # TEGRA is not set
+  # THUNDER is not set
+  # THUNDER2 is not set
+  # UNIPHIER is not set
+  # VEXPRESS is not set
+  # XGENE is not set
+  # ZX is not set
+  # ZYNQMP is not set
+ARM64=y
+ARM64_
+  4K_PAGES=y
+  CONT_SHIFT=4
+  CRYPTO=y
+  DMA_
+    IOMMU_ALIGNMENT=9
+    USE_IOMMU=y
+  ERRATUM_
+    1024718=y
+    1188873=y
+    1463225=y
+    1542418=y
+    1542419=y
+    819472=y
+    824069=y
+    826319=y
+    827319=y
+    832075=y
+    843419=y
+    845719=y
+    858921=y
+  HW_AFDBM=y
+  LSE_ATOMICS=y
+  MODULE_PLTS=y
+  PAGE_SHIFT=12
+  PAN=y
+  PA_
+    BITS=48
+    BITS_48=y
+  RAS_EXTN=y
+  SSBD=y
+  SVE=y
+  SW_TTBR0_PAN=y
+  TAGGED_ADDR_ABI=y
+  UAO=y
+  VA_
+    BITS=39
+    BITS_
+      39=y
+      # 48 is not set
+  # 16K_PAGES is not set
+  # 64K_PAGES is not set
+  # PMEM is not set
+  # PTDUMP_DEBUGFS is not set
+  # RANDOMIZE_TEXT_OFFSET is not set
+  # RELOC_TEST is not set
+  # STRICT_BREAK_BEFORE_MAKE is not set
+  # VHE is not set
+ARMV8_DEPRECATED=y
+ARM_
+  AMBA=y
+  ARCH_
+    TIMER=y
+    TIMER_
+      EVTSTREAM=y
+      OOL_WORKAROUND=y
+      # VCT_ACCESS is not set
+  CPUIDLE=y
+  DSU_PMU=y
+  GIC=y
+  GIC_
+    MAX_NR=1
+    V2M=y
+    V3=y
+    V3_
+      ITS=y
+      ITS_PCI=y
+      # ACL is not set
+  MEMLAT_MON=y
+  PMU=y
+  PSCI_
+    FW=y
+    # CHECKER is not set
+  QCOM_
+    CPUFREQ_
+      HW=y
+      # HW_DEBUG is not set
+      # KRYO is not set
+    DEVFREQ_
+      FW=y
+      QOSLAT=y
+  SMMU=y
+  # BIG_LITTLE_CPUFREQ is not set
+  # CCI_PMU is not set
+  # CCN is not set
+  # MHU is not set
+  # SCMI_PROTOCOL is not set
+  # SCPI_PROTOCOL is not set
+  # SDE_INTERFACE is not set
+  SMMU_ (is not set)
+    SELFTEST
+    TESTBUS_DUMP
+    V3
+  # SPE_PMU is not set
+  # TIMER_SP804 is not set
+ASHMEM=y
+ASN1=y
+ASSOCIATIVE_ARRAY=y
+ASYMMETRIC_
+  KEY_TYPE=y
+  PUBLIC_KEY_SUBTYPE=y
+AUDIT=y
+AUDITSYSCALL=y
+AUDIT_
+  ARCH_COMPAT_GENERIC=y
+  COMPAT_GENERIC=y
+  GENERIC=y
+  TREE=y
+  WATCH=y
+BACKLIGHT_
+  CLASS_DEVICE=y
+  GENERIC=y
+  LCD_SUPPORT=y
+  QCOM_SPMI_WLED=y
+  # ADP8860 is not set
+  # ADP8870 is not set
+  # ARCXCNN is not set
+  # BD6107 is not set
+  # GPIO is not set
+  # LM3630A is not set
+  # LM3639 is not set
+  # LP855X is not set
+  # LV5207LP is not set
+  # PM8941_WLED is not set
+  # PWM is not set
+BALANCE_ANON_FILE_RECLAIM=y
+BASE_
+  FULL=y
+  SMALL=0
+BATTERY_
+  BQ27750=y
+  DETECT=y
+  # BQ27XXX is not set
+  # DS2780 is not set
+  # DS2781 is not set
+  # DS2782 is not set
+  # GAUGE_LTC2941 is not set
+  # LEGO_EV3 is not set
+  # MAX17040 is not set
+  # MAX17042 is not set
+  # SBS is not set
+BBK_
+  FINGERPRINT=y
+  FP_
+    HBM_INPUT=y
+    ID=y
+  GF9518=y
+  # FPC1511 is not set
+  # GF3208 is not set
+  # NT16605 is not set
+BCMA_POSSIBLE=y
+BIG_
+  ORDER_MONITOR=y
+  # KEYS is not set
+BINARY_PRINTF=y
+BINFMT_
+  ELF=y
+  SCRIPT=y
+  # MISC is not set
+BITREVERSE=y
+BLK_
+  CGROUP=y
+  DEV=y
+  DEV_
+    BSG=y
+    DM=y
+    DM_BUILTIN=y
+    INITRD=y
+    LOOP=y
+    LOOP_MIN_COUNT=16
+    NVME=y
+    RAM=y
+    RAM_
+      COUNT=16
+      SIZE=8192
+    SD=y
+    # 3W_XXXX_RAID is not set
+    # BSGLIB is not set
+    # CRYPTOLOOP is not set
+    # DAC960 is not set
+    # DRBD is not set
+    # INTEGRITY is not set
+    # IO_TRACE is not set
+    # MD is not set
+    # NBD is not set
+    # NULL_BLK is not set
+    # PCIESSD_MTIP32XX is not set
+    # RBD is not set
+    # RSXX is not set
+    # SKD is not set
+    # SR is not set
+    # SX8 is not set
+    # THROTTLING is not set
+    # UMEM is not set
+    # ZONED is not set
+  ENHANCEMENT=y
+  FATE_QOS=y
+  INLINE_
+    ENCRYPTION=y
+    ENCRYPTION_FALLBACK=y
+  MQ_PCI=y
+  PM=y
+  SCSI_REQUEST=y
+  # CGROUP_IOLATENCY is not set
+  # CMDLINE_PARSER is not set
+  # SED_OPAL is not set
+  # WBT is not set
+BLOCK=y
+BLOCK_COMPAT=y
+BONDING=y
+BOOST_CHARGER_BQ25790=y
+BOOTPARAM_
+  HUNG_
+    TASK_
+      PANIC_VALUE=0
+      # PANIC is not set
+BPF=y
+BPF_
+  EVENTS=y
+  JIT=y
+  JIT_ALWAYS_ON=y
+  SYSCALL=y
+  # STREAM_PARSER is not set
+BQL=y
+BRANCH_PROFILE_NONE=y
+BRIDGE=y
+BRIDGE_
+  EBT_
+    BROUTE=y
+    # 802_3 is not set
+    # AMONG is not set
+    # ARP is not set
+    # ARPREPLY is not set
+    # DNAT is not set
+    # IP is not set
+    # IP6 is not set
+    # LIMIT is not set
+    # LOG is not set
+    # MARK is not set
+    # MARK_T is not set
+    # NFLOG is not set
+    # PKTTYPE is not set
+    # REDIRECT is not set
+    # SNAT is not set
+    # STP is not set
+    T_ (is not set)
+      FILTER
+      NAT
+    # VLAN is not set
+  IGMP_SNOOPING=y
+  NF_EBTABLES=y
+  # NETFILTER is not set
+BT=y
+BTFM_
+  SLIM=y
+  # SLIM_WCN3990 is not set
+BT_
+  BREDR=y
+  HS=y
+  LE=y
+  SLIM_QCA6390=y
+  # BNEP is not set
+  # HCIBCM203X is not set
+  # HCIBFUSB is not set
+  # HCIBPA10X is not set
+  # HCIBTSDIO is not set
+  # HCIBTUSB is not set
+  # HCIUART is not set
+  # HCIVHCI is not set
+  # HIDP is not set
+  # LEDS is not set
+  # MRVL is not set
+  # RFCOMM is not set
+  # SELFTEST is not set
+BUG=y
+BUILDTIME_EXTABLE_SORT=y
+BUILD_
+  ARM64_
+    UNCOMPRESSED_KERNEL=y
+    # APPENDED_DTB_IMAGE is not set
+    # DT_OVERLAY is not set
+    # KERNEL_COMPRESSION_GZIP is not set
+  BIN2C=y
+  SALT=""
+BUS_AUTO_SUSPEND=y
+CAVIUM_
+  ERRATUM_
+    22375=y
+    23154=y
+    27456=y
+    30115=y
+  PTP=y
+CC_
+  HAS_
+    ASM_GOTO=y
+    AUTO_
+      VAR_
+        INIT_
+          PATTERN=y
+          ZERO=y
+    KASAN_
+      GENERIC=y
+      SW_TAGS=y
+    SANCOV_TRACE_PC=y
+    STACKPROTECTOR_NONE=y
+  HAVE_SHADOW_CALL_STACK=y
+  IS_CLANG=y
+  OPTIMIZE_
+    FOR_
+      PERFORMANCE=y
+      # SIZE is not set
+CFG80211=y
+CFG80211_
+  CRDA_SUPPORT=y
+  DEFAULT_PS=y
+  INTERNAL_REGDB=y
+  REQUIRE_SIGNED_REGDB=y
+  USE_KERNEL_REGDB_KEYS=y
+  # CERTIFICATION_ONUS is not set
+  # DEVELOPER_WARNINGS is not set
+  # WEXT is not set
+CFQ_GROUP_IOSCHED=y
+CGROUPS=y
+CGROUP_
+  BPF=y
+  CPUACCT=y
+  FREEZER=y
+  SCHED=y
+  WRITEBACK=y
+  # DEBUG is not set
+  # DEVICE is not set
+  NET_ (is not set)
+    CLASSID
+    PRIO
+  # PERF is not set
+  # PIDS is not set
+  # RDMA is not set
+CHR_
+  DEV_
+    SCH=y
+    SG=y
+    # OSST is not set
+    # ST is not set
+CLANG_VERSION=100005
+CLD_LL_CORE=y
+CLKDEV_LOOKUP=y
+CLONE_BACKWARDS=y
+CLS_
+  U32_
+    MARK=y
+    # PERF is not set
+CLZ_TAB=y
+CMA=y
+CMA_
+  ALIGNMENT=8
+  AREAS=16
+  SIZE_
+    MBYTES=16
+    SEL_
+      MBYTES=y
+      # MAX is not set
+      # MIN is not set
+      # PERCENTAGE is not set
+  # DEBUG is not set
+CMDLINE="cgroup_disable=pressure"
+CMDLINE_
+  EXTEND=y
+  # FORCE is not set
+  # FROM_BOOTLOADER is not set
+  # PARTITION is not set
+CNSS2=y
+CNSS2_
+  QMI=y
+  # DEBUG is not set
+CNSS_
+  ASYNC=y
+  GENL=y
+  QCA6390=y
+  QMI_SVC=y
+  UTILS=y
+  # EMULATION is not set
+  # QCA6290 is not set
+  # QCA6490 is not set
+COMMON_
+  CLK=y
+  CLK_
+    QCOM=y
+    XGENE=y
+    # CDCE706 is not set
+    # CDCE925 is not set
+    # CS2000_CP is not set
+    # MAX9485 is not set
+    # PWM is not set
+    # SI514 is not set
+    # SI5351 is not set
+    # SI544 is not set
+    # SI570 is not set
+    # VC5 is not set
+    # VERSATILE is not set
+    # XLNX_CLKWZRD is not set
+COMPACTION=y
+COMPAT=y
+COMPAT_
+  32BIT_TIME=y
+  BINFMT_ELF=y
+  NETLINK_MESSAGES=y
+  OLD_SIGACTION=y
+  # BRK is not set
+CONFIGFS_FS=y
+PEM_DRIVERS=m
+CONSOLE_
+  LOGLEVEL_
+    DEFAULT=7
+    QUIET=4
+  TRANSLATIONS=y
+  # FLUSH_ON_HOTPLUG is not set
+CONTEXT_SWITCH_TRACER=y
+COREDUMP=y
+CORESIGHT=y
+CORESIGHT_
+  CSR=y
+  CTI=y
+  CTI_SAVE_DISABLE=y
+  DUMMY=y
+  DYNAMIC_REPLICATOR=y
+  HWEVENT=y
+  LINKS_AND_SINKS=y
+  LINK_
+    AND_SINK_TMC=y
+    # LATE_DISABLE is not set
+  OST=y
+  REMOTE_
+    ETM=y
+    ETM_DEFAULT_ENABLE=0
+  STM=y
+  TGU=y
+  TPDA=y
+  TPDM=y
+  # CATU is not set
+  SINK_ (is not set)
+    ETBV10
+    TPIU
+  # SOURCE_ETM4X is not set
+  # TPDM_DEFAULT_ENABLE is not set
+CP15_BARRIER_EMULATION=y
+CPUSETS=y
+CPU_
+  BOOST=y
+  FREQ=y
+  FREQ_
+    DEFAULT_
+      GOV_
+        PERFORMANCE=y
+        # CONSERVATIVE is not set
+        # ONDEMAND is not set
+        # POWERSAVE is not set
+        # SCHEDUTIL is not set
+        # USERSPACE is not set
+    GOV_
+      ATTR_SET=y
+      COMMON=y
+      CONSERVATIVE=y
+      ONDEMAND=y
+      PERFORMANCE=y
+      POWERSAVE=y
+      SCHEDUTIL=y
+      USERSPACE=y
+    TIMES=y
+    # MSM is not set
+    # STAT is not set
+  IDLE=y
+  IDLE_
+    GOV_
+      MENU=y
+      # LADDER is not set
+    MULTIPLE_DRIVERS=y
+  ISOLATION=y
+  PM=y
+  RMAP=y
+  THERMAL=y
+  # BIG_ENDIAN is not set
+  # HOTPLUG_STATE_CONTROL is not set
+CRC16=y
+CRC32=y
+CRC32_
+  SLICEBY8=y
+  # BIT is not set
+  # SARWATE is not set
+  # SELFTEST is not set
+  # SLICEBY4 is not set
+CRC8=y
+CRC_
+  CCITT=y
+  # ITU_T is not set
+  # T10DIF is not set
+CROSS_MEMORY_ATTACH=y
+CRYPTO=y
+CRYPTO_
+  ACOMP2=y
+  AEAD=y
+  AEAD2=y
+  AES=y
+  AES_
+    ARM64=y
+    ARM64_
+      CE=y
+      CE_
+        BLK=y
+        CCM=y
+      NEON_BLK=y
+      # BS is not set
+    # TI is not set
+  AKCIPHER=y
+  AKCIPHER2=y
+  ALGAPI=y
+  ALGAPI2=y
+  ANSI_CPRNG=y
+  ARC4=y
+  AUTHENC=y
+  BLKCIPHER=y
+  BLKCIPHER2=y
+  CBC=y
+  CCM=y
+  CHACHA20=y
+  CHACHA20POLY1305=y
+  CMAC=y
+  CRC32=y
+  CRC32C=y
+  CRYPTD=y
+  CTR=y
+  CTS=y
+  DEFLATE=y
+  DES=y
+  DEV_
+    QCEDEV=y
+    QCOM_
+      MSM_QCE=y
+      # ICE is not set
+      # RNG is not set
+    QCRYPTO=y
+    # CAVIUM_ZIP is not set
+    # CCP is not set
+    # CCREE is not set
+    # HISI_SEC is not set
+    # NITROX_CNN55XX is not set
+    # OTA_CRYPTO is not set
+    # QCE is not set
+  DRBG=y
+  DRBG_
+    HMAC=y
+    MENU=y
+    # CTR is not set
+    # HASH is not set
+  ECB=y
+  ECDH=y
+  ECHAINIV=y
+  GCM=y
+  GF128MUL=y
+  GHASH=y
+  GHASH_ARM64_CE=y
+  HASH=y
+  HASH2=y
+  HASH_INFO=y
+  HMAC=y
+  HW=y
+  JITTERENTROPY=y
+  KPP=y
+  KPP2=y
+  LZ4=y
+  LZO=y
+  MANAGER=y
+  MANAGER2=y
+  MANAGER_DISABLE_TESTS=y
+  MD5=y
+  NULL=y
+  NULL2=y
+  POLY1305=y
+  RNG=y
+  RNG2=y
+  RNG_DEFAULT=y
+  RSA=y
+  SEQIV=y
+  SHA1=y
+  SHA1_ARM64_CE=y
+  SHA256=y
+  SHA256_ARM64=y
+  SHA2_ARM64_CE=y
+  SHA512=y
+  SIMD=y
+  TWOFISH=y
+  TWOFISH_COMMON=y
+  WORKQUEUE=y
+  XCBC=y
+  XTS=y
+  # 842 is not set
+  # ADIANTUM is not set
+  # AEGIS128 is not set
+  # AEGIS128L is not set
+  # AEGIS256 is not set
+  # ANUBIS is not set
+  # BLOWFISH is not set
+  # CAMELLIA is not set
+  # CAST5 is not set
+  # CAST6 is not set
+  # CFB is not set
+  # CHACHA20_NEON is not set
+  # CRC32_ARM64_CE is not set
+  # CRCT10DIF is not set
+  # DH is not set
+  # FCRYPT is not set
+  # KEYWRAP is not set
+  # KHAZAD is not set
+  # LRW is not set
+  # LZ4HC is not set
+  # MCRYPTD is not set
+  # MD4 is not set
+  # MICHAEL_MIC is not set
+  # MORUS1280 is not set
+  # MORUS640 is not set
+  # PCBC is not set
+  # PCRYPT is not set
+  # RMD128 is not set
+  # RMD160 is not set
+  # RMD256 is not set
+  # RMD320 is not set
+  # SALSA20 is not set
+  # SEED is not set
+  # SERPENT is not set
+  # SHA3 is not set
+  # SHA3_ARM64 is not set
+  SHA512_ (is not set)
+    ARM64
+    ARM64_CE
+  # SM3 is not set
+  # SM3_ARM64_CE is not set
+  # SM4 is not set
+  # SM4_ARM64_CE is not set
+  # TEA is not set
+  # TEST is not set
+  # TGR192 is not set
+  # USER is not set
+  USER_ (is not set)
+    API_
+      AEAD
+      HASH
+      RNG
+      SKCIPHER
+  # VMAC is not set
+  # WP512 is not set
+  # ZSTD is not set
+DCACHE_WORD_ACCESS=y
+DDR_BW_REQUEST=y
+DEBUG_
+  ALIGN_RODATA=y
+  BUGVERBOSE=y
+  INFO=y
+  KERNEL=y
+  KMEMLEAK=y
+  KMEMLEAK_
+    DEFAULT_OFF=y
+    EARLY_LOG_SIZE=16000
+    # TEST is not set
+  LIST=y
+  # ATOMIC_SLEEP is not set
+  # BLK_CGROUP is not set
+  # BLOCK_EXT_DEVT is not set
+  # CONSOLE_UNHASHED_POINTERS is not set
+  # CREDENTIALS is not set
+  # DEVRES is not set
+  # DRIVER is not set
+  # FORCE_WEAK_PER_CPU is not set
+  # FS is not set
+  # GPIO is not set
+  INFO_ (is not set)
+    DWARF4
+    REDUCED
+    SPLIT
+  # KOBJECT is not set
+  # LOCKING_API_SELFTESTS is not set
+  # LOCK_ALLOC is not set
+  # MEMORY_INIT is not set
+  # MODULE_LOAD_INFO is not set
+  # MUTEXES is not set
+  # NOTIFIERS is not set
+  # OBJECTS is not set
+  # PAGEALLOC is not set
+  # PAGE_REF is not set
+  # PANIC_ON_OOM is not set
+  # PERF_USE_VMALLOC is not set
+  # PER_CPU_MAPS is not set
+  # PINCTRL is not set
+  # PI_LIST is not set
+  # PREEMPT is not set
+  # RODATA_TEST is not set
+  # RSEQ is not set
+  # RT_MUTEXES is not set
+  # RWSEMS is not set
+  # SECTION_MISMATCH is not set
+  # SG is not set
+  # SHIRQ is not set
+  # SPINLOCK is not set
+  # STACK_USAGE is not set
+  # TASK_STACK_SCAN_OFF is not set
+  # TEST_DRIVER_REMOVE is not set
+  # TIMEKEEPING is not set
+  # VIRTUAL is not set
+  # VM is not set
+  # WQ_FORCE_RR_CPU is not set
+  # WW_MUTEX_SLOWPATH is not set
+  # WX is not set
+DECOMPRESS_
+  BZIP2=y
+  GZIP=y
+  LZ4=y
+  LZMA=y
+DEFAULT_
+  CFQ=y
+  HOSTNAME="(none)"
+  HUNG_TASK_TIMEOUT=120
+  IOSCHED="cfq"
+  MMAP_MIN_ADDR=4096
+  SECURITY="selinux"
+  SECURITY_
+    SELINUX=y
+    # APPARMOR is not set
+    # DAC is not set
+    # SMACK is not set
+  TCP_CONG="cubic"
+  # DEADLINE is not set
+  # NOOP is not set
+DETECT_HUNG_TASK=y
+DEVFREQ_
+  GOV_
+    CDSPL3=y
+    MEMLAT=y
+    PASSIVE=y
+    PERFORMANCE=y
+    POWERSAVE=y
+    QCOM_
+      ADRENO_TZ=y
+      BW_HWMON=y
+      CACHE_HWMON=y
+      GPUBW_MON=y
+    SIMPLE_ONDEMAND=y
+    STATICMAP=y
+    USERSPACE=y
+  SIMPLE_DEV=y
+  THERMAL=y
+DEV_COREDUMP=y
+DIAGFWD_BRIDGE_CODE=y
+DIAG_
+  CHAR=y
+  OVER_USB=y
+DIALOG_DA9313_DIVIDER=y
+DMADEVICES=y
+DMA_
+  CMA=y
+  DIRECT_OPS=y
+  ENGINE=y
+  OF=y
+  SHARED_BUFFER=y
+  VIRTUAL_CHANNELS=y
+  # API_DEBUG is not set
+  # FENCE_TRACE is not set
+DM_
+  BUFIO=y
+  CRYPT=y
+  DEFAULT_KEY=y
+  SNAPSHOT=y
+  UEVENT=y
+  VERITY=y
+  VERITY_
+    FEC=y
+    HASH_
+      PREFETCH_
+        MIN_
+          SIZE=1
+          # SIZE_128 is not set
+    # AVB is not set
+  ANDROID_ (is not set)
+    VERITY
+    VERITY_AT_MOST_ONCE_DEFAULT_ENABLED
+  # BOW is not set
+  # CACHE is not set
+  # DEBUG is not set
+  # DEBUG_BLOCK_MANAGER_LOCKING is not set
+  # DELAY is not set
+  # ERA is not set
+  # FLAKEY is not set
+  # INTEGRITY is not set
+  # LOG_WRITES is not set
+  # MIRROR is not set
+  # MQ_DEFAULT is not set
+  # MULTIPATH is not set
+  # RAID is not set
+  # SWITCH is not set
+  # THIN_PROVISIONING is not set
+  # UNSTRIPED is not set
+  # WRITECACHE is not set
+  # ZERO is not set
+DNOTIFY=y
+DQL=y
+DRM=y
+DRM_
+  BRIDGE=y
+  KMS_HELPER=y
+  LONTIUM_LT9611UXC=y
+  MIPI_DSI=y
+  PANEL=y
+  PANEL_
+    BRIDGE=y
+    ORIENTATION_QUIRKS=y
+    # ARM_VERSATILE is not set
+    ILITEK_ (is not set)
+      IL9322
+      ILI9881C
+    # INNOLUX_P079ZCA is not set
+    # JDI_LT070ME05000 is not set
+    # LG_LG4573 is not set
+    # LVDS is not set
+    # ORISETECH_OTM8009A is not set
+    # PANASONIC_VVX10F034N00 is not set
+    # RASPBERRYPI_TOUCHSCREEN is not set
+    # RAYDIUM_RM68200 is not set
+    SAMSUNG_ (is not set)
+      LD9040
+      S6E3HA2
+      S6E63J0X03
+      S6E8AA0
+    # SEIKO_43WVF1G is not set
+    SHARP_ (is not set)
+      LQ101R1SX01
+      LS043T1LE01
+    # SIMPLE is not set
+    # SITRONIX_ST7789V is not set
+  # AMDGPU is not set
+  # ANALOGIX_ANX78XX is not set
+  # ARCPGU is not set
+  # AST is not set
+  # BOCHS is not set
+  # CDNS_DSI is not set
+  # CIRRUS_QEMU is not set
+  DEBUG_ (is not set)
+    MM
+    SELFTEST
+  DP_ (is not set)
+    AUX_CHARDEV
+    CEC
+  # DUMB_VGA_DAC is not set
+  # FBDEV_EMULATION is not set
+  # HDLCD is not set
+  HISI_ (is not set)
+    HIBMC
+    KIRIN
+  I2C_ (is not set)
+    ADV7511
+    CH7006
+    NXP_
+      TDA9950
+      TDA998X
+    SIL164
+  # LEGACY is not set
+  # LOAD_EDID_FIRMWARE is not set
+  # LVDS_ENCODER is not set
+  # MALI_DISPLAY is not set
+  # MEGACHIPS_STDPXXXX_GE_B850V3_FW is not set
+  # MGAG200 is not set
+  # MSM is not set
+  # MXSFB is not set
+  # NOUVEAU is not set
+  # NXP_PTN3460 is not set
+  # PARADE_PS8622 is not set
+  # PL111 is not set
+  # QXL is not set
+  # RADEON is not set
+  RCAR_ (is not set)
+    DW_HDMI
+    LVDS
+  # SII902X is not set
+  # SII9234 is not set
+  # SIL_SII8620 is not set
+  # THINE_THC63LVD1024 is not set
+  # TINYDRM is not set
+  # TI_TFP410 is not set
+  # TOSHIBA_TC358767 is not set
+  # UDL is not set
+  # VGEM is not set
+  # VKMS is not set
+DST_CACHE=y
+DTC=y
+DT_IDLE_STATES=y
+DUAL_LINK_TURBO=y
+DUMMY=y
+DUMMY_
+  CONSOLE=y
+  CONSOLE_
+    COLUMNS=80
+    ROWS=25
+  # IRQ is not set
+DVB_
+  CORE=y
+  MAX_ADAPTERS=16
+  MPQ=m
+  MPQ_
+    DEMUX=m
+    NUM_DMX_DEVICES=4
+    SW=y
+  NET=y
+  # AS102 is not set
+  # B2C2_FLEXCOP_USB is not set
+  # DEMUX_SECTION_LOSS_LOG is not set
+  # DYNAMIC_MINORS is not set
+  # MMAP is not set
+  # PLATFORM_DRIVERS is not set
+  TTUSB_ (is not set)
+    BUDGET
+    DEC
+  # ULE_DEBUG is not set
+  # USB_V2 is not set
+ECRYPT_
+  FS=y
+  FS_MESSAGING=y
+EDAC=y
+EDAC_
+  KRYO_
+    ARM64=y
+    ARM64_
+      PANIC_
+        ON_
+          UE=y
+          # CE is not set
+      # POLL is not set
+  LEGACY_SYSFS=y
+  SUPPORT=y
+  # CORTEX_ARM64 is not set
+  # DEBUG is not set
+  # QCOM is not set
+  # THUNDERX is not set
+  # XGENE is not set
+EFI_PARTITION=y
+ELFCORE=y
+ELF_CORE=y
+EMBEDDED=y
+ENABLE_MUST_CHECK=y
+ENERGY_MODEL=y
+EPOLL=y
+EROFS_
+  FS=y
+  FS_
+    CLUSTER_PAGE_LIMIT=1
+    DEBUG=y
+    POSIX_ACL=y
+    SECURITY=y
+    XATTR=y
+    ZIP=y
+ESE_COLDRESET=y
+ESOC=y
+ESOC_
+  CLIENT=y
+  DEV=y
+  MDM_
+    4x=y
+    DRV=y
+    # DBG_ENG is not set
+  # DEBUG is not set
+ETHERNET=y
+EVENTFD=y
+EVENT_TRACING=y
+EXPERT=y
+EXPORTFS=y
+EXT4_
+  ENCRYPTION=y
+  FS=y
+  FS_
+    ENCRYPTION=y
+    POSIX_ACL=y
+    SECURITY=y
+  USE_FOR_EXT2=y
+  # DEBUG is not set
+EXTCON=y
+EXTCON_
+  GPIO=y
+  USB_GPIO=y
+  # ADC_JACK is not set
+  # MAX3355 is not set
+  # QCOM_SPMI_MISC is not set
+  # RT8973A is not set
+  # SM5502 is not set
+EXTRA_
+  FIRMWARE="stm32l011x4/SDirectCharger.bin stm32l011x4/BDirectCharger.bin stm32l011x4/BDirectCharger_66W.bin stm32l011x4/DirectCharger_nation_sc8571_80W.bin stm32l011x4/DirectCharger_bq_80W.bin"
+  FIRMWARE_DIR="firmware"
+EZRAM=y
+EZRAM_
+  MEMCG_SCORE=y
+  # DEBUG is not set
+F2FS_
+  CHECK_FS=y
+  FS=y
+  FS_
+    POSIX_ACL=y
+    SECURITY=y
+    XATTR=y
+    # COMPRESSION is not set
+    # ENCRYPTION is not set
+  STAT_FS=y
+  # FAULT_INJECTION is not set
+FAIR_GROUP_SCHED=y
+FAT_
+  DEFAULT_
+    CODEPAGE=437
+    IOCHARSET="iso8859-1"
+    # UTF8 is not set
+  FS=y
+FB=y
+FB_
+  ARMCLCD=y
+  CFB_
+    COPYAREA=y
+    FILLRECT=y
+    IMAGEBLIT=y
+  CMDLINE=y
+  MODE_HELPERS=y
+  NOTIFY=y
+  # 3DFX is not set
+  # ARK is not set
+  # ASILIANT is not set
+  # ATY is not set
+  # ATY128 is not set
+  # BROADSHEET is not set
+  # CARMINE is not set
+  # CIRRUS is not set
+  # CYBER2000 is not set
+  # FOREIGN_ENDIAN is not set
+  # I740 is not set
+  # IBM_GXT4500 is not set
+  # IMSTT is not set
+  # KYRO is not set
+  # MATROX is not set
+  # MB862XX is not set
+  # METRONOME is not set
+  # MSM is not set
+  # NEOMAGIC is not set
+  # NVIDIA is not set
+  # OPENCORES is not set
+  # PM2 is not set
+  # PM3 is not set
+  # RADEON is not set
+  # RIVA is not set
+  # S1D13XXX is not set
+  # S3 is not set
+  # SAVAGE is not set
+  # SIMPLE is not set
+  # SIS is not set
+  # SM712 is not set
+  # SM750 is not set
+  # SMSCUFX is not set
+  # SSD1307 is not set
+  # TFT is not set
+  # TILEBLITTING is not set
+  # TRIDENT is not set
+  # UDL is not set
+  # VIRTUAL is not set
+  # VOODOO1 is not set
+  # VT8623 is not set
+  # XGI is not set
+FCACHE_CTRL=y
+FIB_RULES=y
+FILE_LOCKING=y
+FIXED_PHY=y
+FIX_EARLYCON_MEM=y
+FORCE_MAX_ZONEORDER=11
+FORTIFY_SOURCE=y
+FRAME_
+  POINTER=y
+  VECTOR=y
+  WARN=2048
+FREEZER=y
+FSL_
+  ERRATUM_A008585=y
+  # EDMA is not set
+FSNOTIFY=y
+FS_
+  ENCRYPTION=y
+  ENCRYPTION_
+    ALGS=y
+    INLINE_CRYPT=y
+  ERR_RECORD=y
+  IOMAP=y
+  MBCACHE=y
+  MODIFY=y
+  POSIX_ACL=y
+  VERITY=y
+  VERITY_
+    BUILTIN_SIGNATURES=y
+    # DEBUG is not set
+  # DAX is not set
+FTRACE=y
+FUEL_SUMMARY=y
+FUSE_
+  FS=y
+  STATISTICS=y
+FUTEX=y
+FUTEX_PI=y
+FW_
+  LOADER=y
+  LOADER_
+    USER_
+      HELPER=y
+      HELPER_FALLBACK=y
+  # CACHE is not set
+  # CFG_SYSFS is not set
+GCC_VERSION=0
+GENERIC_
+  ALLOCATOR=y
+  ARCH_TOPOLOGY=y
+  BUG=y
+  BUG_RELATIVE_POINTERS=y
+  CALIBRATE_DELAY=y
+  CLOCKEVENTS=y
+  CLOCKEVENTS_BROADCAST=y
+  CPU_
+    AUTOPROBE=y
+    VULNERABILITIES=y
+  CSUM=y
+  EARLY_IOREMAP=y
+  GETTIMEOFDAY=y
+  HWEIGHT=y
+  IDLE_POLL_SETUP=y
+  IRQ_
+    EFFECTIVE_AFF_MASK=y
+    MIGRATION=y
+    MULTI_HANDLER=y
+    PROBE=y
+    SHOW=y
+    SHOW_LEVEL=y
+  MSI_
+    IRQ=y
+    IRQ_DOMAIN=y
+  NET_UTILS=y
+  PCI_IOMAP=y
+  PHY=y
+  PINCONF=y
+  SCHED_CLOCK=y
+  SMP_IDLE_THREAD=y
+  STRNCPY_FROM_USER=y
+  STRNLEN_USER=y
+  TIME_VSYSCALL=y
+  TRACER=y
+  ADC_ (is not set)
+    BATTERY
+    THERMAL
+GLOB=y
+GPIOLIB=y
+GPIOLIB_
+  FASTPATH_LIMIT=512
+  IRQCHIP=y
+GPIO_
+  SYSFS=y
+  # 74X164 is not set
+  # 74XX_MMIO is not set
+  # ADNP is not set
+  # ADP5588 is not set
+  # ALTERA is not set
+  # BT8XX is not set
+  # DWAPB is not set
+  # FTGPIO010 is not set
+  # GENERIC_PLATFORM is not set
+  # GRGPIO is not set
+  # HLWD is not set
+  # MAX3191X is not set
+  # MAX7300 is not set
+  # MAX7301 is not set
+  # MAX732X is not set
+  # MB86S7X is not set
+  # MC33880 is not set
+  # MOCKUP is not set
+  # PCA953X is not set
+  # PCF857X is not set
+  # PCIE_IDIO_24 is not set
+  # PCI_IDIO_16 is not set
+  # PISOSR is not set
+  # PL061 is not set
+  # RDC321X is not set
+  # SYSCON is not set
+  # TPIC2810 is not set
+  # XGENE is not set
+  # XILINX is not set
+  # XRA1403 is not set
+GRO_CELLS=y
+GSI=y
+GSI_REGISTER_VERSION_2=y
+HANDLE_DOMAIN_IRQ=y
+HAPTICS_DRIVER=y
+HARDENED_
+  USERCOPY=y
+  USERCOPY_
+    FALLBACK=y
+    # PAGESPAN is not set
+HARDEN_
+  EL2_VECTORS=y
+  # BRANCH_PREDICTOR is not set
+HARDIRQS_SW_RESEND=y
+HAS_
+  DMA=y
+  IOMEM=y
+  IOPORT_MAP=y
+HAVE_
+  ALIGNED_STRUCT_PAGE=y
+  ARCH_
+    AUDITSYSCALL=y
+    BITREVERSE=y
+    HUGE_VMAP=y
+    JUMP_LABEL=y
+    KASAN=y
+    KASAN_SW_TAGS=y
+    KGDB=y
+    MMAP_
+      RND_
+        BITS=y
+        COMPAT_BITS=y
+    PFN_VALID=y
+    PREL32_RELOCATIONS=y
+    SECCOMP_FILTER=y
+    THREAD_STRUCT_WHITELIST=y
+    TRACEHOOK=y
+    TRANSPARENT_HUGEPAGE=y
+    VMAP_STACK=y
+  ARM_SMCCC=y
+  CLK=y
+  CLK_PREPARE=y
+  CMPXCHG_
+    DOUBLE=y
+    LOCAL=y
+  CONTEXT_TRACKING=y
+  C_RECORDMCOUNT=y
+  DEBUG_
+    BUGVERBOSE=y
+    KMEMLEAK=y
+  DMA_CONTIGUOUS=y
+  DYNAMIC_FTRACE=y
+  EBPF_JIT=y
+  EFFICIENT_UNALIGNED_ACCESS=y
+  FTRACE_MCOUNT_RECORD=y
+  FUNCTION_
+    GRAPH_TRACER=y
+    TRACER=y
+  GCC_PLUGINS=y
+  GENERIC_
+    DMA_COHERENT=y
+    GUP=y
+    VDSO=y
+  HARDENED_USERCOPY_ALLOCATOR=y
+  HW_BREAKPOINT=y
+  IRQ_TIME_ACCOUNTING=y
+  KERNEL_
+    GZIP=y
+    LZ4=y
+  KPROBES=y
+  KRETPROBES=y
+  MEMBLOCK=y
+  MEMORY_PRESENT=y
+  MOD_ARCH_SPECIFIC=y
+  NET_DSA=y
+  NMI=y
+  PATA_PLATFORM=y
+  PERF_
+    EVENTS=y
+    REGS=y
+    USER_STACK_DUMP=y
+  RCU_TABLE_FREE=y
+  REGS_AND_STACK_ACCESS_API=y
+  RSEQ=y
+  SCHED_AVG_IRQ=y
+  STACKPROTECTOR=y
+  SYSCALL_TRACEPOINTS=y
+  UID16=y
+  USERSPACE_LOW_MEMORY_KILLER=y
+  VIRT_CPU_ACCOUNTING_GEN=y
+HDCP_QSEECOM=y
+HDMI=y
+HID=y
+HID_
+  APPLE=y
+  ELECOM=y
+  GENERIC=y
+  MAGICMOUSE=y
+  MICROSOFT=y
+  MULTITOUCH=y
+  NINTENDO=y
+  PLANTRONICS=y
+  QVR=y
+  SONY=y
+  # A4TECH is not set
+  # ACCUTOUCH is not set
+  # ACRUX is not set
+  # ALPS is not set
+  # APPLEIR is not set
+  # ASUS is not set
+  # AUREAL is not set
+  # BATTERY_STRENGTH is not set
+  # BELKIN is not set
+  # BETOP_FF is not set
+  # CHERRY is not set
+  # CHICONY is not set
+  # CMEDIA is not set
+  # CORSAIR is not set
+  # COUGAR is not set
+  # CYPRESS is not set
+  # DRAGONRISE is not set
+  # ELAN is not set
+  # ELO is not set
+  # EMS_FF is not set
+  # EZKEY is not set
+  # GEMBIRD is not set
+  # GFRM is not set
+  # GOOGLE_HAMMER is not set
+  # GREENASIA is not set
+  # GT683R is not set
+  # GYRATION is not set
+  # HOLTEK is not set
+  # ICADE is not set
+  # ITE is not set
+  # JABRA is not set
+  # KENSINGTON is not set
+  # KEYTOUCH is not set
+  # KYE is not set
+  # LCPOWER is not set
+  # LED is not set
+  # LENOVO is not set
+  # LOGITECH is not set
+  # MAYFLASH is not set
+  # MONTEREY is not set
+  # NTI is not set
+  # NTRIG is not set
+  # ORTEK is not set
+  # PANTHERLORD is not set
+  # PENMOUNT is not set
+  # PETALYNX is not set
+  # PICOLCD is not set
+  # PID is not set
+  # PRIMAX is not set
+  # PRODIKEYS is not set
+  # REDRAGON is not set
+  # RETRODE is not set
+  # RMI is not set
+  # ROCCAT is not set
+  # SAITEK is not set
+  # SAMSUNG is not set
+  # SENSOR_HUB is not set
+  # SMARTJOYPLUS is not set
+  # SPEEDLINK is not set
+  # STEAM is not set
+  # STEELSERIES is not set
+  # SUNPLUS is not set
+  # THINGM is not set
+  # THRUSTMASTER is not set
+  # TIVO is not set
+  # TOPSEED is not set
+  # TWINHAN is not set
+  # UCLOGIC is not set
+  # UDRAW_PS3 is not set
+  # WACOM is not set
+  # WALTOP is not set
+  # WIIMOTE is not set
+  # XINMO is not set
+  # ZEROPLUS is not set
+  # ZYDACRON is not set
+HIGHATOMIC_POOL=y
+HIGH_RES_TIMERS=y
+HISILICON_
+  ERRATUM_
+    161010101=y
+    161600802=y
+HL6111R=y
+HOLES_IN_ZONE=y
+HOTPLUG_
+  CPU=y
+  # PCI is not set
+HWMON=y
+HWSPINLOCK=y
+HWSPINLOCK_QCOM=y
+HW_
+  CONSOLE=y
+  PERF_EVENTS=y
+  RANDOM=y
+  RANDOM_
+    CAVIUM=y
+    MSM_LEGACY=y
+    # TIMERIOMEM is not set
+HZ=250
+HZ_
+  250=y
+  # 100 is not set
+  # 1000 is not set
+  # 300 is not set
+  # PERIODIC is not set
+I2C=y
+I2C_
+  ALGOBIT=y
+  BOARDINFO=y
+  CHARDEV=y
+  COMPAT=y
+  HELPER_AUTO=y
+  MUX=y
+  QCOM_GENI=y
+  RTC6226_QCA=y
+  # ALI1535 is not set
+  # ALI1563 is not set
+  # ALI15X3 is not set
+  # AMD756 is not set
+  # AMD8111 is not set
+  # ARB_GPIO_CHALLENGE is not set
+  # CADENCE is not set
+  # CBUS_GPIO is not set
+  DEBUG_ (is not set)
+    ALGO
+    BUS
+    CORE
+  # DEMUX_PINCTRL is not set
+  DESIGNWARE_ (is not set)
+    PCI
+    PLATFORM
+  # DIOLAN_U2C is not set
+  # EMEV2 is not set
+  # GPIO is not set
+  # HID is not set
+  # I801 is not set
+  # ISCH is not set
+  # MSM_V2 is not set
+  MUX_ (is not set)
+    GPIO
+    GPMUX
+    LTC4306
+    MLXCPLD
+    PCA9541
+    PCA954x
+    PINCTRL
+    REG
+  # NFORCE2 is not set
+  # NOMADIK is not set
+  # OCORES is not set
+  # PARPORT_LIGHT is not set
+  # PCA_PLATFORM is not set
+  # PIIX4 is not set
+  # QUP is not set
+  # RK3X is not set
+  # ROBOTFUZZ_OSIF is not set
+  # SIMTEC is not set
+  # SIS5595 is not set
+  # SIS630 is not set
+  # SIS96X is not set
+  # SLAVE is not set
+  # STUB is not set
+  # TAOS_EVM is not set
+  # THUNDERX is not set
+  # TINY_USB is not set
+  # VIA is not set
+  # VIAPRO is not set
+  # XILINX is not set
+I3C=y
+I3C_MASTER_QCOM_GENI=y
+IIO=y
+IKCONFIG=y
+IKCONFIG_PROC=y
+IKHEADERS=y
+ILLEGAL_POINTER_VALUE=0xdead000000000000
+INCREMENTAL_FS=y
+INET=y
+INET6_
+  AH=y
+  ESP=y
+  IPCOMP=y
+  TUNNEL=y
+  XFRM_
+    MODE_
+      BEET=y
+      TRANSPORT=y
+      TUNNEL=y
+      # ROUTEOPTIMIZATION is not set
+    TUNNEL=y
+  # ESP_OFFLOAD is not set
+INET_
+  AH=y
+  DIAG=y
+  DIAG_DESTROY=y
+  ESP=y
+  IPCOMP=y
+  SCTP_DIAG=y
+  TCP_DIAG=y
+  TUNNEL=y
+  UDP_DIAG=y
+  XFRM_
+    MODE_
+      BEET=y
+      TRANSPORT=y
+      TUNNEL=y
+    TUNNEL=y
+  # ESP_OFFLOAD is not set
+  # RAW_DIAG is not set
+INITRAMFS_
+  SOURCE=""
+  # FORCE is not set
+INIT_
+  ENV_ARG_LIMIT=32
+  STACK_
+    NONE=y
+    ALL_ (is not set)
+      PATTERN
+      ZERO
+  ON_ (is not set)
+    ALLOC_DEFAULT_ON
+    FREE_DEFAULT_ON
+INOTIFY_USER=y
+INPUT=y
+INPUT_
+  EVDEV=y
+  FF_MEMLESS=y
+  JOYSTICK=y
+  KEYBOARD=y
+  LEDS=y
+  MISC=y
+  QPNP_POWER_ON=y
+  QTI_HAPTICS=y
+  TABLET=y
+  TIMESTAMP=y
+  TOUCHSCREEN=y
+  UINPUT=y
+  # AD714X is not set
+  # ADXL34X is not set
+  # ATI_REMOTE2 is not set
+  # ATMEL_CAPTOUCH is not set
+  # BMA150 is not set
+  # CM109 is not set
+  # CMA3000 is not set
+  # DRV260X_HAPTICS is not set
+  # DRV2665_HAPTICS is not set
+  # DRV2667_HAPTICS is not set
+  # E3X0_BUTTON is not set
+  # EVBUG is not set
+  # GP2A is not set
+  # GPIO is not set
+  GPIO_ (is not set)
+    BEEPER
+    DECODER
+    ROTARY_ENCODER
+  # HBTP_INPUT is not set
+  # IMS_PCU is not set
+  # JOYDEV is not set
+  # KEYCOMBO is not set
+  # KEYRESET is not set
+  # KEYSPAN_REMOTE is not set
+  # KXTJ9 is not set
+  # LASER_TMF8801 is not set
+  # MATRIXKMAP is not set
+  # MMA8450 is not set
+  # MOUSE is not set
+  # MOUSEDEV is not set
+  # PCF8574 is not set
+  # PM8941_PWRKEY is not set
+  # PM8XXX_VIBRATOR is not set
+  # POLLDEV is not set
+  # POWERMATE is not set
+  PWM_ (is not set)
+    BEEPER
+    VIBRA
+  # REGULATOR_HAPTIC is not set
+  # SOC_BUTTON_ARRAY is not set
+  # SPARSEKMAP is not set
+  # YEALINK is not set
+INTEGRITY=y
+INTEGRITY_
+  AUDIT=y
+  # SIGNATURE is not set
+IOMMU_
+  API=y
+  DMA=y
+  IOVA=y
+  IO_
+    PGTABLE=y
+    PGTABLE_
+      FAST=y
+      LPAE=y
+      # ARMV7S is not set
+      FAST_ (is not set)
+        PROVE_TLB
+        SELFTEST
+      # LPAE_SELFTEST is not set
+  SUPPORT=y
+  # DEFAULT_PASSTHROUGH is not set
+  # TLBSYNC_DEBUG is not set
+ION=y
+ION_
+  POOL_
+    AUTO_REFILL=y
+    FILL_MARK=100
+  # CARVEOUT_HEAP is not set
+  # CHUNK_HEAP is not set
+  # CMA_HEAP is not set
+  # DEFER_FREE_NO_SCHED_IDLE is not set
+  # FORCE_DMA_SYNC is not set
+  # SYSTEM_HEAP is not set
+IOSCHED_
+  CFQ=y
+  DEADLINE=y
+  NOOP=y
+  # BFQ is not set
+IP6_
+  NF_
+    FILTER=y
+    IPTABLES=y
+    MANGLE=y
+    MATCH_
+      RPFILTER=y
+      # AH is not set
+      # EUI64 is not set
+      # FRAG is not set
+      # HL is not set
+      # IPV6HEADER is not set
+      # MH is not set
+      # OPTS is not set
+      # RT is not set
+      # SRH is not set
+    RAW=y
+    TARGET_
+      REJECT=y
+      # HL is not set
+      # SYNPROXY is not set
+    # NAT is not set
+    # SECURITY is not set
+IPA3=y
+IPA3_
+  MHI_
+    PRIME_MANAGER=y
+    # PROXY is not set
+  REGDUMP=y
+  REGDUMP_
+    IPA_4_5=y
+    NUM_EXTRA_ENDP_REGS=0
+IPA_
+  WDI_UNIFIED_API=y
+  # DEBUG is not set
+IPC_LOGGING=y
+IPV6=y
+IPV6_
+  MIP6=y
+  MULTIPLE_TABLES=y
+  NDISC_NODETYPE=y
+  OPTIMISTIC_DAD=y
+  ROUTER_PREF=y
+  ROUTE_INFO=y
+  SIT=y
+  SUBTREES=y
+  TUNNEL=y
+  VTI=y
+  # GRE is not set
+  # ILA is not set
+  # MROUTE is not set
+  SEG6_ (is not set)
+    HMAC
+    LWTUNNEL
+  # SIT_6RD is not set
+IP_
+  ADVANCED_ROUTER=y
+  MULTICAST=y
+  MULTIPLE_TABLES=y
+  NF_
+    ARPFILTER=y
+    ARPTABLES=y
+    ARP_MANGLE=y
+    FILTER=y
+    IPTABLES=y
+    MANGLE=y
+    MATCH_
+      AH=y
+      ECN=y
+      RPFILTER=y
+      TTL=y
+    NAT=y
+    RAW=y
+    SECURITY=y
+    TARGET_
+      MASQUERADE=y
+      NETMAP=y
+      REDIRECT=y
+      REJECT=y
+      # CLUSTERIP is not set
+      # ECN is not set
+      # SYNPROXY is not set
+      # TTL is not set
+  PNP=y
+  PNP_
+    DHCP=y
+    # BOOTP is not set
+    # RARP is not set
+  ROUTE_
+    VERBOSE=y
+    # MULTIPATH is not set
+  SCTP=y
+  # DCCP is not set
+  # FIB_TRIE_STATS is not set
+  # MROUTE is not set
+  # SET is not set
+  # VS is not set
+IRQCHIP=y
+IRQ_
+  DOMAIN=y
+  DOMAIN_HIERARCHY=y
+  FORCED_THREADING=y
+  TIME_ACCOUNTING=y
+  WORK=y
+  # POLL is not set
+JBD2=y
+JOYSTICK_
+  XPAD=y
+  XPAD_
+    FF=y
+    LEDS=y
+  # A3D is not set
+  # ADI is not set
+  # ANALOG is not set
+  # AS5011 is not set
+  # COBRA is not set
+  # GF2K is not set
+  # GRIP is not set
+  # GRIP_MP is not set
+  # GUILLEMOT is not set
+  # IFORCE is not set
+  # INTERACT is not set
+  # JOYDUMP is not set
+  # MAGELLAN is not set
+  # PSXPAD_SPI is not set
+  # PXRC is not set
+  # SIDEWINDER is not set
+  # SPACEBALL is not set
+  # SPACEORB is not set
+  # STINGER is not set
+  # TMDC is not set
+  # TWIDJOY is not set
+  # WARRIOR is not set
+  # ZHENHUA is not set
+KALLSYMS=y
+KALLSYMS_
+  ALL=y
+  BASE_RELATIVE=y
+KASAN_STACK=0
+KERNEL_
+  GZIP=y
+  MODE_NEON=y
+  # LZ4 is not set
+KERNFS=y
+KEYBOARD_
+  ATKBD=y
+  GPIO=y
+  # ADC is not set
+  # ADP5588 is not set
+  # ADP5589 is not set
+  # BCM is not set
+  # CAP11XX is not set
+  # DLINK_DIR685 is not set
+  # GPIO_POLLED is not set
+  # LKKBD is not set
+  # LM8323 is not set
+  # LM8333 is not set
+  # MATRIX is not set
+  # MAX7359 is not set
+  # MCS is not set
+  # MPR121 is not set
+  # NEWTON is not set
+  # OMAP4 is not set
+  # OPENCORES is not set
+  # QT1070 is not set
+  # QT2160 is not set
+  # SAMSUNG is not set
+  # STOWAWAY is not set
+  # SUNKBD is not set
+  # TCA6416 is not set
+  # TCA8418 is not set
+  # TM2_TOUCHKEY is not set
+  # XTKBD is not set
+KEYS=y
+KEYS_COMPAT=y
+KILLER_OPT=y
+KMEM_EVENT=y
+KRYO_PMU_WORKAROUND=y
+KUSER_HELPERS=y
+L2TP=y
+L2TP_
+  ETH=y
+  IP=y
+  V3=y
+LCD_
+  CLASS_DEVICE=m
+  # AMS369FG06 is not set
+  # HX8357 is not set
+  # ILI922X is not set
+  # ILI9320 is not set
+  # L4F00242T03 is not set
+  # LD9040 is not set
+  # LMS283GF05 is not set
+  # LMS501KF03 is not set
+  # LTV350QV is not set
+  # OTM3225A is not set
+  # PLATFORM is not set
+  # S6E63M0 is not set
+  # TDO24M is not set
+  # VGG2432A4 is not set
+LDISC_AUTOLOAD=y
+LEDS_
+  CLASS=y
+  QPNP_
+    FLASH_V2=y
+    # VIBRATOR_LDO is not set
+  QTI_TRI_LED=y
+  TRIGGERS=y
+  TRIGGER_
+    TIMER=y
+    # ACTIVITY is not set
+    # BACKLIGHT is not set
+    # CAMERA is not set
+    # CPU is not set
+    # DEFAULT_ON is not set
+    # GPIO is not set
+    # HEARTBEAT is not set
+    # NETDEV is not set
+    # ONESHOT is not set
+    # PANIC is not set
+    # TRANSIENT is not set
+  # BCM6328 is not set
+  # BCM6358 is not set
+  # BD2802 is not set
+  # BLINKM is not set
+  # BRIGHTNESS_HW_CHANGED is not set
+  # CLASS_FLASH is not set
+  # CR0014114 is not set
+  # DAC124S085 is not set
+  # GPIO is not set
+  # IS31FL319X is not set
+  # IS31FL32XX is not set
+  # LM3530 is not set
+  # LM355x is not set
+  # LM3642 is not set
+  # LM3692X is not set
+  # LP3944 is not set
+  # LP3952 is not set
+  # LP5521 is not set
+  # LP5523 is not set
+  # LP5562 is not set
+  # LP8501 is not set
+  # LP8860 is not set
+  # LT3593 is not set
+  # MLXREG is not set
+  # PCA9532 is not set
+  # PCA955X is not set
+  # PCA963X is not set
+  # PWM is not set
+  # REGULATOR is not set
+  # SYSCON is not set
+  # TCA6507 is not set
+  # TLC591XX is not set
+  # USER is not set
+LIBCRC32C=y
+LIBFDT=y
+LLC=y
+LOCALVERSION="-perf"
+LOCKDEP_SUPPORT=y
+LOCK_
+  DEBUGGING_SUPPORT=y
+  SPIN_ON_OWNER=y
+  # STAT is not set
+  # TORTURE_TEST is not set
+LOGO=y
+LOGO_
+  LINUX_
+    CLUT224=y
+    # MONO is not set
+    # VGA16 is not set
+LOG_
+  BUF_SHIFT=20
+  CPU_MAX_BUF_SHIFT=17
+LSM_MMAP_MIN_ADDR=32768
+LTO_NONE=y
+LZ4_
+  COMPRESS=y
+  DECOMPRESS=y
+LZO_
+  COMPRESS=y
+  DECOMPRESS=y
+MAC80211_STA_HASH_MAX_SIZE=0
+MAGIC_
+  SYSRQ=y
+  SYSRQ_
+    DEFAULT_ENABLE=0x1
+    SERIAL=y
+MAILBOX=y
+MANDATORY_FILE_LOCKING=y
+MAY_USE_DEVLINK=y
+MD=y
+MDIO_
+  BUS=y
+  DEVICE=y
+  # BCM_UNIMAC is not set
+  # BITBANG is not set
+  BUS_ (is not set)
+    MUX_
+      GPIO
+      MMIOREG
+  # HISI_FEMAC is not set
+  # MSCC_MIIM is not set
+  # OCTEON is not set
+  # THUNDER is not set
+MEDIA_
+  ATTACH=y
+  CAMERA_SUPPORT=y
+  CONTROLLER=y
+  DIGITAL_TV_SUPPORT=y
+  RADIO_SUPPORT=y
+  SUBDRV_AUTOSELECT=y
+  SUPPORT=y
+  TUNER=y
+  TUNER_
+    MC44S803=y
+    MT20XX=y
+    SIMPLE=y
+    TDA18271=y
+    TDA827X=y
+    TDA8290=y
+    TDA9887=y
+    TEA5761=y
+    TEA5767=y
+    XC2028=y
+    XC4000=y
+    XC5000=y
+  USB_SUPPORT=y
+  # ANALOG_TV_SUPPORT is not set
+  # CEC_SUPPORT is not set
+  # CONTROLLER_DVB is not set
+  # PCI_SUPPORT is not set
+  # SDR_SUPPORT is not set
+MEMBARRIER=y
+MEMCG=y
+MEMCG_
+  KMEM=y
+  SWAP=y
+  SWAP_ENABLED=y
+MEMFD_CREATE=y
+MEMORY_
+  ISOLATION=y
+  # FAILURE is not set
+  # HOTPLUG is not set
+  # STATE_TIME is not set
+MEM_
+  BIGDATA=y
+  # SHARE_QMI_SERVICE is not set
+MESSAGE_LOGLEVEL_DEFAULT=4
+MFD_
+  CORE=y
+  I2C_PMIC=y
+  SPMI_PMIC=y
+  SYSCON=y
+  # 88PM800 is not set
+  # 88PM805 is not set
+  # 88PM860X is not set
+  # AAT2870_CORE is not set
+  # ACT8945A is not set
+  ARIZONA_ (is not set)
+    I2C
+    SPI
+  # AS3711 is not set
+  # AS3722 is not set
+  ATMEL_ (is not set)
+    FLEXCOM
+    HLCDC
+  # AXP20X_I2C is not set
+  # BCM590XX is not set
+  # BD9571MWV is not set
+  # CPCAP is not set
+  # CROS_EC is not set
+  DA9052_ (is not set)
+    I2C
+    SPI
+  # DA9055 is not set
+  # DA9062 is not set
+  # DA9063 is not set
+  # DA9150 is not set
+  # DLN2 is not set
+  # HI6421_PMIC is not set
+  # JANZ_CMODIO is not set
+  # KEMPLD is not set
+  # LM3533 is not set
+  # LP3943 is not set
+  # LP8788 is not set
+  # MADERA is not set
+  # MAX14577 is not set
+  # MAX77620 is not set
+  # MAX77686 is not set
+  # MAX77693 is not set
+  # MAX77843 is not set
+  # MAX8907 is not set
+  # MAX8925 is not set
+  # MAX8997 is not set
+  # MAX8998 is not set
+  MC13XXX_ (is not set)
+    I2C
+    SPI
+  # MENF21BMC is not set
+  # MT6397 is not set
+  # PALMAS is not set
+  # PCF50633 is not set
+  # QCOM_RPM is not set
+  # RC5T583 is not set
+  # RDC321X is not set
+  # RETU is not set
+  # RK808 is not set
+  # RN5T618 is not set
+  # ROHM_BD718XX is not set
+  # RT5033 is not set
+  # SEC_CORE is not set
+  # SI476X_CORE is not set
+  # SKY81452 is not set
+  # SM501 is not set
+  # SMSC is not set
+  # STMPE is not set
+  # TC3589X is not set
+  TI_ (is not set)
+    AM335X_TSCADC
+    LMU
+    LP873X
+    LP87565
+  # TPS65086 is not set
+  # TPS65090 is not set
+  # TPS65217 is not set
+  # TPS65218 is not set
+  # TPS6586X is not set
+  # TPS65910 is not set
+  TPS65912_ (is not set)
+    I2C
+    SPI
+  # TPS80031 is not set
+  # VIPERBOARD is not set
+  # VX855 is not set
+  # WL1273_CORE is not set
+  WM831X_ (is not set)
+    I2C
+    SPI
+  # WM8350_I2C is not set
+  # WM8400 is not set
+  # WM8994 is not set
+MHI_
+  BUS=y
+  NETDEV=y
+  QCOM=y
+  SATELLITE=y
+  UCI=y
+  # DEBUG is not set
+MICROCHIP_
+  PHY=y
+  # T1_PHY is not set
+MIGRATION=y
+MII=y
+MINIDUMP_MAX_ENTRIES=200
+MISC_
+  FILESYSTEMS=y
+  RTSX_ (is not set)
+    PCI
+    USB
+MMC=y
+MMC_
+  BLOCK=y
+  BLOCK_
+    DEFERRED_RESUME=y
+    MINORS=32
+  CQHCI=y
+  CQHCI_
+    CRYPTO=y
+    CRYPTO_QTI=y
+  SDHCI=y
+  SDHCI_
+    IO_ACCESSORS=y
+    MSM=y
+    PLTFM=y
+    # CADENCE is not set
+    # F_SDH30 is not set
+    OF_ (is not set)
+      ARASAN
+      AT91
+      DWCMSHC
+    # OMAP is not set
+    # PCI is not set
+    # XENON is not set
+  TEST=y
+  # ARMMMCI is not set
+  # CB710 is not set
+  # CRYPTO is not set
+  # DEBUG is not set
+  # DW is not set
+  # IPC_LOGGING is not set
+  # MTK is not set
+  # SPI is not set
+  # TIFM_SD is not set
+  # TOSHIBA_PCI is not set
+  # USDHI6ROL0 is not set
+  # USHC is not set
+  # VIA_SDMMC is not set
+  # VUB300 is not set
+MMU=y
+MODULES=y
+MODULES_
+  TREE_LOOKUP=y
+  USE_ELF_RELA=y
+MODULE_
+  SIG=y
+  SIG_
+    ALL=y
+    FORCE=y
+    HASH="sha512"
+    KEY="certs/signing_key.pem"
+    SHA512=y
+    # SHA1 is not set
+    # SHA224 is not set
+    # SHA256 is not set
+    # SHA384 is not set
+  UNLOAD=y
+  # COMPRESS is not set
+  FORCE_ (is not set)
+    LOAD
+    UNLOAD
+  # SRCVERSION_ALL is not set
+MODVERSIONS=y
+MPILIB=y
+MQ_
+  IOSCHED_
+    DEADLINE=y
+    KYBER=y
+MSDOS_
+  FS=y
+  PARTITION=y
+MSM_
+  11AD=m
+  ADSPRPC=y
+  BOOT_STATS=y
+  BT_POWER=y
+  CAMCC_KONA=y
+  CDSP_LOADER=y
+  CLK_AOP_QMP=y
+  CVP_V4L2=y
+  DEBUGCC_KONA=y
+  DISPCC_KONA=y
+  EVENT_TIMER=y
+  EXT_DISPLAY=y
+  GCC_
+    KONA=y
+    # 8660 is not set
+    # 8916 is not set
+    # 8960 is not set
+    # 8974 is not set
+    # 8994 is not set
+    # 8996 is not set
+    # 8998 is not set
+  GLOBAL_SYNX=y
+  GPUCC_KONA=y
+  HSUSB_PHY=y
+  NPU=y
+  NPUCC_KONA=y
+  PERFORMANCE=y
+  PIL=y
+  PIL_
+    SSR_GENERIC=y
+    # MSS_QDSP6V5 is not set
+  PM=y
+  QMP=y
+  RDBG=m
+  SERVICE_
+    LOCATOR=y
+    NOTIFIER=y
+  SPCOM=y
+  SPSS_UTILS=y
+  SUBSYSTEM_RESTART=y
+  SYSMON_QMI_COMM=y
+  TZ_LOG=y
+  VIDEOCC_KONA=y
+  # BAM_DMUX is not set
+  # BCL_PERIPHERAL_CTL is not set
+  # CAMERA is not set
+  # CORE_HANG_DETECT is not set
+  # DBA is not set
+  # FASTCVPD is not set
+  GLADIATOR_ (is not set)
+    ERP
+    HANG_DETECT
+  # IDLE_STATS is not set
+  # JTAGV8 is not set
+  # L2_SPM is not set
+  # LCC_8960 is not set
+  MMCC_ (is not set)
+    8960
+    8974
+    8996
+  # QBT_HANDLER is not set
+  # QUSB_PHY is not set
+  # RPM_SMD is not set
+  # SPM is not set
+  # VIDC_3X_V4L2 is not set
+MULTIUSER=y
+MUTEX_SPIN_ON_OWNER=y
+NAMESPACES=y
+NEED_
+  DMA_MAP_STATE=y
+  SG_DMA_LENGTH=y
+NET=y
+NETDEVICES=y
+NETFILTER=y
+NETFILTER_
+  ADVANCED=y
+  CONNCOUNT=y
+  FAMILY_
+    ARP=y
+    BRIDGE=y
+  INGRESS=y
+  NETLINK=y
+  NETLINK_
+    LOG=y
+    QUEUE=y
+    # ACCT is not set
+    # GLUE_CT is not set
+    # OSF is not set
+  XTABLES=y
+  XT_
+    CONNMARK=y
+    MARK=y
+    MATCH_
+      BPF=y
+      COMMENT=y
+      CONNLIMIT=y
+      CONNMARK=y
+      CONNTRACK=y
+      DSCP=y
+      ECN=y
+      ESP=y
+      HASHLIMIT=y
+      HELPER=y
+      HL=y
+      IPRANGE=y
+      LENGTH=y
+      LIMIT=y
+      MAC=y
+      MARK=y
+      MULTIPORT=y
+      OWNER=y
+      PKTTYPE=y
+      POLICY=y
+      QUOTA=y
+      QUOTA2=y
+      QUOTA2_LOG=y
+      SOCKET=y
+      STATE=y
+      STATISTIC=y
+      STRING=y
+      TIME=y
+      U32=y
+      # ADDRTYPE is not set
+      # CGROUP is not set
+      # CLUSTER is not set
+      # CONNBYTES is not set
+      # CONNLABEL is not set
+      # CPU is not set
+      # DCCP is not set
+      # DEVGROUP is not set
+      # IPCOMP is not set
+      # L2TP is not set
+      # NFACCT is not set
+      # OSF is not set
+      # RATEEST is not set
+      # REALM is not set
+      # RECENT is not set
+      # SCTP is not set
+      # TCPMSS is not set
+    NAT=y
+    TARGET_
+      CLASSIFY=y
+      CONNMARK=y
+      CONNSECMARK=y
+      CT=y
+      DSCP=y
+      HARDIDLETIMER=y
+      IDLETIMER=y
+      LOG=y
+      MARK=y
+      NETMAP=y
+      NFLOG=y
+      NFQUEUE=y
+      NOTRACK=y
+      REDIRECT=y
+      SECMARK=y
+      TCPMSS=y
+      TEE=y
+      TPROXY=y
+      TRACE=y
+      # AUDIT is not set
+      # CHECKSUM is not set
+      # HL is not set
+      # HMARK is not set
+      # LED is not set
+      # RATEEST is not set
+      # TCPOPTSTRIP is not set
+NETLABEL=y
+NETQOS_AWARE=y
+NETWORK_
+  FILESYSTEMS=y
+  SECMARK=y
+  # PHY_TIMESTAMPING is not set
+NET_
+  ACT_
+    GACT=y
+    MIRRED=y
+    SKBEDIT=y
+    # BPF is not set
+    # CONNMARK is not set
+    # CSUM is not set
+    # IFE is not set
+    # IPT is not set
+    # NAT is not set
+    # PEDIT is not set
+    # POLICE is not set
+    # SAMPLE is not set
+    # SIMP is not set
+    # SKBMOD is not set
+    # TUNNEL_KEY is not set
+    # VLAN is not set
+  CLS=y
+  CLS_
+    ACT=y
+    BPF=y
+    FLOW=y
+    FW=y
+    U32=y
+    # BASIC is not set
+    # CGROUP is not set
+    # FLOWER is not set
+    # IND is not set
+    # MATCHALL is not set
+    # ROUTE4 is not set
+    # RSVP is not set
+    # RSVP6 is not set
+    # TCINDEX is not set
+  CORE=y
+  EGRESS=y
+  EMATCH=y
+  EMATCH_
+    CMP=y
+    META=y
+    NBYTE=y
+    STACK=32
+    TEXT=y
+    U32=y
+    # IPT is not set
+  FLOW_LIMIT=y
+  INGRESS=y
+  IPGRE_DEMUX=y
+  IPVTI=y
+  IP_TUNNEL=y
+  KEY=y
+  NS=y
+  PTP_CLASSIFY=y
+  RX_BUSY_POLL=y
+  SCHED=y
+  SCH_
+    FIFO=y
+    HTB=y
+    INGRESS=y
+    MULTIQ=y
+    NETEM=y
+    PRIO=y
+    # CAKE is not set
+    # CBQ is not set
+    # CBS is not set
+    # CHOKE is not set
+    # CODEL is not set
+    # DEFAULT is not set
+    # DRR is not set
+    # DSMARK is not set
+    # ETF is not set
+    # FQ is not set
+    # FQ_CODEL is not set
+    # GRED is not set
+    # HFSC is not set
+    # HHF is not set
+    # MQPRIO is not set
+    # PIE is not set
+    # PLUG is not set
+    # QFQ is not set
+    # RED is not set
+    # SFB is not set
+    # SFQ is not set
+    # SKBPRIO is not set
+    # TBF is not set
+    # TEQL is not set
+  UDP_TUNNEL=y
+  VENDOR_
+    3COM=y
+    8390=y
+    ADAPTEC=y
+    AGERE=y
+    ALACRITECH=y
+    ALTEON=y
+    AMAZON=y
+    AMD=y
+    AQUANTIA=y
+    ARC=y
+    ATHEROS=y
+    AURORA=y
+    BROADCOM=y
+    BROCADE=y
+    CADENCE=y
+    CAVIUM=y
+    CHELSIO=y
+    CISCO=y
+    CORTINA=y
+    DEC=y
+    DLINK=y
+    EMULEX=y
+    EZCHIP=y
+    HISILICON=y
+    HP=y
+    HUAWEI=y
+    I825XX=y
+    INTEL=y
+    MARVELL=y
+    MELLANOX=y
+    MICREL=y
+    MICROCHIP=y
+    MICROSEMI=y
+    MYRI=y
+    NATSEMI=y
+    NETERION=y
+    NETRONOME=y
+    NI=y
+    NVIDIA=y
+    OKI=y
+    PACKET_ENGINES=y
+    QLOGIC=y
+    QUALCOMM=y
+    RDC=y
+    REALTEK=y
+    RENESAS=y
+    ROCKER=y
+    SAMSUNG=y
+    SEEQ=y
+    SILAN=y
+    SIS=y
+    SMSC=y
+    SOCIONEXT=y
+    SOLARFLARE=y
+    STMICRO=y
+    SUN=y
+    SYNOPSYS=y
+    TEHUTI=y
+    TI=y
+    VIA=y
+    WIZNET=y
+  # 9P is not set
+  # DEVLINK is not set
+  # DROP_MONITOR is not set
+  # DSA is not set
+  # FAILOVER is not set
+  # FC is not set
+  # FOU is not set
+  # FOU_IP_TUNNELS is not set
+  # IFE is not set
+  # IPGRE is not set
+  # IPIP is not set
+  # KEY_MIGRATE is not set
+  # L3_MASTER_DEV is not set
+  # NCSI is not set
+  # NSH is not set
+  # PKTGEN is not set
+  # SWITCHDEV is not set
+  # TEAM is not set
+  # TULIP is not set
+NEW_LEDS=y
+NFC_
+  QTI_I2C=m
+  # NQ is not set
+NF_
+  CONNTRACK=y
+  CONNTRACK_
+    AMANDA=y
+    BROADCAST=y
+    EVENTS=y
+    FTP=y
+    H323=y
+    IRC=y
+    MARK=y
+    NETBIOS_NS=y
+    PPTP=y
+    PROCFS=y
+    SANE=y
+    SECMARK=y
+    TFTP=y
+    # LABELS is not set
+    # SIP is not set
+    # SNMP is not set
+    # TIMEOUT is not set
+    # TIMESTAMP is not set
+    # ZONES is not set
+  CT_
+    NETLINK=y
+    PROTO_
+      DCCP=y
+      GRE=y
+      SCTP=y
+      UDPLITE=y
+  DEFRAG_
+    IPV4=y
+    IPV6=y
+  DUP_
+    IPV4=y
+    IPV6=y
+  LOG_
+    COMMON=y
+    IPV4=y
+    IPV6=y
+    # ARP is not set
+    # NETDEV is not set
+  NAT=y
+  NAT_
+    AMANDA=y
+    FTP=y
+    H323=y
+    IPV4=y
+    IRC=y
+    MASQUERADE_IPV4=y
+    NEEDED=y
+    PPTP=y
+    PROTO_
+      DCCP=y
+      GRE=y
+      SCTP=y
+      UDPLITE=y
+    REDIRECT=y
+    TFTP=y
+    # IPV6 is not set
+  REJECT_
+    IPV4=y
+    IPV6=y
+  SOCKET_
+    IPV4=y
+    IPV6=y
+  TPROXY_
+    IPV4=y
+    IPV6=y
+  # TABLES is not set
+NL80211_TESTMODE=y
+NLATTR=y
+NLS=y
+NLS_
+  CODEPAGE_
+    437=y
+    # 1250 is not set
+    # 1251 is not set
+    # 737 is not set
+    # 775 is not set
+    # 850 is not set
+    # 852 is not set
+    # 855 is not set
+    # 857 is not set
+    # 860 is not set
+    # 861 is not set
+    # 862 is not set
+    # 863 is not set
+    # 864 is not set
+    # 865 is not set
+    # 866 is not set
+    # 869 is not set
+    # 874 is not set
+    # 932 is not set
+    # 936 is not set
+    # 949 is not set
+    # 950 is not set
+  DEFAULT="iso8859-1"
+  ISO8859_
+    1=y
+    # 13 is not set
+    # 14 is not set
+    # 15 is not set
+    # 2 is not set
+    # 3 is not set
+    # 4 is not set
+    # 5 is not set
+    # 6 is not set
+    # 7 is not set
+    # 8 is not set
+    # 9 is not set
+  # ASCII is not set
+  KOI8_ (is not set)
+    R
+    U
+  MAC_ (is not set)
+    CELTIC
+    CENTEURO
+    CROATIAN
+    CYRILLIC
+    GAELIC
+    GREEK
+    ICELAND
+    INUIT
+    ROMAN
+    ROMANIAN
+    TURKISH
+  # UTF8 is not set
+NOP_
+  TRACER=y
+  USB_XCEIV=y
+NO_
+  BOOTMEM=y
+  HZ=y
+  HZ_
+    COMMON=y
+    IDLE=y
+    # FULL is not set
+NR_CPUS=8
+NVM=y
+NVMEM=y
+NVMEM_
+  SPMI_SDAM=y
+  # SYSFS is not set
+NVME_
+  CORE=y
+  # FC is not set
+  # MULTIPATH is not set
+  # TARGET is not set
+NVM_
+  PBLK=y
+  # PBLK_DEBUG is not set
+OF=y
+OF_
+  ADDRESS=y
+  BATTERYDATA=y
+  EARLY_FLATTREE=y
+  FLATTREE=y
+  GPIO=y
+  IOMMU=y
+  IRQ=y
+  KOBJ=y
+  MDIO=y
+  NET=y
+  RESERVED_MEM=y
+  SLIMBUS=y
+  # OVERLAY is not set
+  # UNITTEST is not set
+OID_REGISTRY=y
+OKL4_
+  GUEST=y
+  LINK_SHBUF=y
+  PIPE=y
+  USER_
+    VIRQ=y
+    # VIPC is not set
+  VTTY=y
+  VTTY_CONSOLE=y
+  # RINGBUF is not set
+OLD_SIGSUSPEND3=y
+OVERLAY_
+  FS=y
+  FS_
+    REDIRECT_
+      ALWAYS_FOLLOW=y
+      # DIR is not set
+    # INDEX is not set
+    # METACOPY is not set
+    # XINO_AUTO is not set
+PACKET=y
+PAGECACHE_STAT=y
+PAGE_
+  COUNTER=y
+  POISONING=y
+  # EXTENSION is not set
+  # OWNER is not set
+  POISONING_ (is not set)
+    ENABLE_DEFAULT
+    NO_SANITY
+    ZERO
+PANIC_
+  ON_
+    OOPS_VALUE=0
+    REFCOUNT_ERROR=y
+    SSR_NOTIF_TIMEOUT=y
+    # DATA_CORRUPTION is not set
+    # OOPS is not set
+    # RT_THROTTLING is not set
+    # SCHED_BUG is not set
+  TIMEOUT=-1
+PARTITION_
+  ADVANCED=y
+  PERCPU=y
+PCI=y
+PCI_
+  DOMAINS=y
+  DOMAINS_GENERIC=y
+  MSI=y
+  MSI_IRQ_DOMAIN=y
+  MSM=y
+  MSM_MSI=y
+  QUIRKS=y
+  SYSCALL=y
+  # DEBUG is not set
+  # ENDPOINT is not set
+  # ENDPOINT_TEST is not set
+  # FTPCI100 is not set
+  # HISI is not set
+  HOST_ (is not set)
+    GENERIC
+    THUNDER_
+      ECAM
+      PEM
+  # IOV is not set
+  # PASID is not set
+  # PRI is not set
+  # STUB is not set
+  # SW_SWITCHTEC is not set
+  # XGENE is not set
+PERF_
+  EVENTS=y
+  # USER_SHARE is not set
+PGTABLE_
+  LEVELS=3
+  # MAPPING is not set
+PG_DIR_RO=y
+PHYLIB=y
+PHYS_ADDR_T_64BIT=y
+PHY_
+  QCOM_
+    UFS=y
+    # APQ8064_SATA is not set
+    # IPQ806X_SATA is not set
+    # QMP is not set
+    # QUSB2 is not set
+  # CPCAP_USB is not set
+  # MAPPHONE_MDM6600 is not set
+  PXA_ (is not set)
+    28NM_
+      HSIC
+      USB2
+  # XGENE is not set
+PINCONF=y
+PINCTRL=y
+PINCTRL_
+  KONA=y
+  MSM=y
+  QCOM_
+    SPMI_PMIC=y
+    # SSBI_PMIC is not set
+  # AMD is not set
+  # APQ8064 is not set
+  # APQ8084 is not set
+  # BENGAL is not set
+  # IPQ4019 is not set
+  # IPQ8064 is not set
+  # IPQ8074 is not set
+  # LAGOON is not set
+  # LITO is not set
+  # MCP23S08 is not set
+  # MDM9615 is not set
+  # MSM8660 is not set
+  # MSM8916 is not set
+  # MSM8960 is not set
+  # MSM8994 is not set
+  # MSM8996 is not set
+  # MSM8998 is not set
+  # MSM8X74 is not set
+  # SCUBA is not set
+  # SDM660 is not set
+  # SDM845 is not set
+  # SINGLE is not set
+  # SX150X is not set
+PINMUX=y
+PKCS7_
+  MESSAGE_PARSER=y
+  # TEST_KEY is not set
+PM=y
+PM_
+  CLK=y
+  DEVFREQ=y
+  GENERIC_
+    DOMAINS=y
+    DOMAINS_
+      OF=y
+      SLEEP=y
+  OPP=y
+  SLEEP=y
+  SLEEP_SMP=y
+  WAKELOCKS=y
+  WAKELOCKS_
+    LIMIT=0
+    # GC is not set
+  # AUTOSLEEP is not set
+  # DEBUG is not set
+  # DEVFREQ_EVENT is not set
+POSIX_
+  TIMERS=y
+  # MQUEUE is not set
+POWER_
+  RESET=y
+  RESET_
+    QCOM=y
+    SYSCON=y
+    XGENE=y
+    # BRCMSTB is not set
+    # GPIO is not set
+    # GPIO_RESTART is not set
+    # LTC2952 is not set
+    # MSM is not set
+    # QCOM_PON is not set
+    # RESTART is not set
+    # SYSCON_POWEROFF is not set
+  SUPPLY=y
+  # AVS is not set
+  # SUPPLY_DEBUG is not set
+PPP=y
+PPPOL2TP=y
+PPP_
+  BSDCOMP=y
+  DEFLATE=y
+  MPPE=y
+  # ASYNC is not set
+  # FILTER is not set
+  # MULTILINK is not set
+  # SYNC_TTY is not set
+PPS=y
+PPTP=y
+PREEMPT=y
+PREEMPT_
+  COUNT=y
+  RCU=y
+  # NONE is not set
+  # TRACER is not set
+  # VOLUNTARY is not set
+PREVENT_FIRMWARE_BUILD=y
+PRINTK=y
+PRINTK_
+  NMI=y
+  SAFE_LOG_BUF_SHIFT=13
+  TIME=y
+PRINT_
+  QUOTA_WARNING=y
+  # VMEMLAYOUT is not set
+PROBE_EVENTS=y
+PROCESS_RECLAIM=y
+PROC_
+  FS=y
+  PAGE_MONITOR=y
+  PID_CPUSET=y
+  SYSCTL=y
+  # CHILDREN is not set
+  # KCORE is not set
+  # UID is not set
+PROFILING=y
+PSI=y
+PTP_1588_CLOCK=y
+PWM=y
+PWM_
+  QTI_LPG=y
+  SYSFS=y
+  # FSL_FTM is not set
+  # PCA9685 is not set
+PWRSEQ_
+  EMMC=y
+  SIMPLE=y
+QCOM_
+  A53PLL=y
+  ADRENO_DEFAULT_GOVERNOR="msm-adreno-tz"
+  APCS_IPC=y
+  BIMC_BWMON=y
+  BUS_
+    RPMH=y
+    SCALING=y
+  CDSP_RM=y
+  CLK_
+    APCS_MSM8916=y
+    RPMH=y
+  COMMAND_DB=y
+  DCC_V2=y
+  DEVFREQ_DEVBW=y
+  EARLY_RANDOM=y
+  EBI2=y
+  EUD=y
+  FALKOR_
+    ERRATUM_
+      1003=y
+      1009=y
+      E1041=y
+  FORCE_WDOG_BITE_ON_PANIC=y
+  FSA4480_I2C=y
+  GDSC=y
+  GENI_SE=y
+  GLINK=y
+  GLINK_PKT=y
+  GPI_
+    DMA=y
+    # DMA_DEBUG is not set
+  INITIAL_LOGBUF=y
+  IPCC=y
+  KGSL=y
+  KGSL_IOMMU=y
+  KONA_LLCC=y
+  LAZY_MAPPING=y
+  LLCC=y
+  LLCC_
+    PERFMON=m
+    PMU=y
+  MDT_LOADER=y
+  MEMORY_DUMP_V2=y
+  MINIDUMP=y
+  PDC=y
+  QDF2400_ERRATUM_0065=y
+  QDSS_BRIDGE=y
+  QFPROM=y
+  QHEE_ENABLE_MEM_PROTECTION=y
+  QMI_
+    DFC=y
+    HELPERS=y
+    POWER_COLLAPSE=y
+    RMNET=y
+  RPMH=y
+  RTB=y
+  RTB_SEPARATE_CPUS=y
+  RUN_QUEUE_STATS=y
+  SCM=y
+  SCM_
+    64=y
+    # DOWNLOAD_MODE_DEFAULT is not set
+  SECURE_BUFFER=y
+  SHOW_RESUME_IRQ=y
+  SMCINVOKE=y
+  SMEM=y
+  SMEM_STATE=y
+  SMP2P=y
+  SMP2P_SLEEPSTATE=y
+  SPMI_
+    ADC5=y
+    TEMP_ALARM=y
+    # IADC is not set
+    # VADC is not set
+  VADC_COMMON=y
+  WATCHDOG_V2=y
+  # APR is not set
+  # BAM_DMA is not set
+  # COINCELL is not set
+  # CPUSS_DUMP is not set
+  # CX_IPEAK is not set
+  # DYN_MINIDUMP_STACK is not set
+  # EMAC is not set
+  # GSBI is not set
+  # HIDMA is not set
+  # HIDMA_MGMT is not set
+  # HYP_CORE_CTL is not set
+  # IOMMU is not set
+  # L2_COUNTERS is not set
+  # LAGOON_LLCC is not set
+  # LITO_LLCC is not set
+  # MPM is not set
+  # RMTFS_MEM is not set
+  # RRADC is not set
+  # SDM845_LLCC is not set
+  # SMD_RPM is not set
+  # SMSM is not set
+  # SPS_DMA is not set
+  # TADC is not set
+  # TSENS is not set
+  # WCNSS_CTRL is not set
+  # WDOG_IPI_ENABLE is not set
+QFMT_
+  V2=y
+  # V1 is not set
+QPNP_
+  FG_
+    GEN4=y
+    # GEN3 is not set
+  PBS=y
+  REVID=y
+  SMB5=y
+  USB_PDPHY=y
+  # MISC is not set
+  # QG is not set
+  # QNOVO5 is not set
+  # SMB2 is not set
+  # SMBLITE is not set
+QRTR=y
+QRTR_
+  MHI=y
+  SMD=y
+  # FIFO is not set
+  # TUN is not set
+  # USB is not set
+QSEECOM=y
+QSEE_
+  IPC_
+    IRQ=y
+    IRQ_BRIDGE=y
+QTEE_SHM_BRIDGE=y
+QTI_
+  ADC_TM=y
+  BCL_
+    PMIC5=y
+    SOC_DRIVER=y
+  CPU_ISOLATE_COOLING_DEVICE=y
+  CRYPTO_
+    COMMON=y
+    TZ=y
+  DDR_STATS_LOG=y
+  IOMMU_SUPPORT=y
+  LIMITS_ISENSE_CDSP=y
+  MAXIM_FAN_CONTROLLER=y
+  QMI_
+    COOLING_DEVICE=y
+    SENSOR=y
+  RPM_STATS_LOG=y
+  SYSTEM_PM=y
+  THERMAL_LIMITS_DCVS=y
+  VIRTUAL_SENSOR=y
+  XR_SMRTVWR_MISC=y
+  # AOP_REG_COOLING_DEVICE is not set
+  # CX_IPEAK_COOLING_DEVICE is not set
+  # HW_KEY_MANAGER is not set
+  # L2_REUSE is not set
+  # LMH_CPU_VDD_COOLING_DEVICE is not set
+QUEUED_
+  RWLOCKS=y
+  SPINLOCKS=y
+QUOTA=y
+QUOTACTL=y
+QUOTA_
+  NETLINK_INTERFACE=y
+  TREE=y
+  # DEBUG is not set
+RADIO_
+  ADAPTERS=y
+  # MAXIRADIO is not set
+  # SAA7706H is not set
+  # SHARK is not set
+  # SHARK2 is not set
+  # SI470X is not set
+  # SI4713 is not set
+  # TEA5764 is not set
+  # TEF6862 is not set
+  # WL1273 is not set
+RANDOMIZE_
+  BASE=y
+  MODULE_REGION_FULL=y
+RAS=y
+RATIONAL=y
+RCU_
+  CPU_STALL_TIMEOUT=21
+  EXPERT=y
+  FANOUT=64
+  FANOUT_LEAF=16
+  FAST_NO_HZ=y
+  NEED_SEGCBLIST=y
+  NOCB_CPU=y
+  PANIC_ON_STALL=0
+  STALL_COMMON=y
+  # BOOST is not set
+  # EQS_DEBUG is not set
+  # PERF_TEST is not set
+  # TORTURE_TEST is not set
+  # TRACE is not set
+RD_
+  BZIP2=y
+  GZIP=y
+  LZMA=y
+  # LZ4 is not set
+  # LZO is not set
+  # XZ is not set
+REED_
+  SOLOMON=y
+  SOLOMON_DEC8=y
+REFCOUNT_FULL=y
+REGMAP=y
+REGMAP_
+  I2C=y
+  IRQ=y
+  MMIO=y
+  SPI=y
+  SPMI=y
+  WCD_IRQ=y
+REGULATOR=y
+REGULATOR_
+  FAN53870=y
+  FIXED_VOLTAGE=y
+  PM8008=y
+  PROXY_CONSUMER=y
+  QPNP_
+    AMOLED=y
+    LCDB=y
+    # LABIBB is not set
+    # OLEDB is not set
+  REFGEN=y
+  RPMH=y
+  STUB=y
+  # 88PG86X is not set
+  # ACT8865 is not set
+  # AD5398 is not set
+  # ANATOP is not set
+  # COOLING_DEVICE is not set
+  # CPR3 is not set
+  # CPR4_MMSS_LDO is not set
+  # CPRH_KBSS is not set
+  # DA9210 is not set
+  # DA9211 is not set
+  # DEBUG is not set
+  # FAN53555 is not set
+  # GPIO is not set
+  # ISL6271A is not set
+  # ISL9305 is not set
+  # LP3971 is not set
+  # LP3972 is not set
+  # LP872X is not set
+  # LP8755 is not set
+  # LTC3589 is not set
+  # LTC3676 is not set
+  # MAX1586 is not set
+  # MAX8649 is not set
+  # MAX8660 is not set
+  # MAX8952 is not set
+  # MAX8973 is not set
+  # MEM_ACC is not set
+  # MSM_GFX_LDO is not set
+  # MT6311 is not set
+  # PFUZE100 is not set
+  # PV88060 is not set
+  # PV88080 is not set
+  # PV88090 is not set
+  # PWM is not set
+  QCOM_ (is not set)
+    RPMH
+    SPMI
+  # SPM is not set
+  # SY8106A is not set
+  # TPS51632 is not set
+  # TPS62360 is not set
+  # TPS65023 is not set
+  # TPS6507X is not set
+  # TPS65132 is not set
+  # TPS6524X is not set
+  # USERSPACE_CONSUMER is not set
+  # VCTRL is not set
+  # VIRTUAL_CONSUMER is not set
+RELOCATABLE=y
+RESET_
+  CONTROLLER=y
+  # QCOM_AOSS is not set
+  # TI_SYSCON is not set
+RFKILL=y
+RFKILL_
+  LEDS=y
+  PM=y
+  # GPIO is not set
+  # INPUT is not set
+RFS_ACCEL=y
+RING_
+  BUFFER=y
+  BUFFER_ (is not set)
+    BENCHMARK
+    STARTUP_TEST
+RMNET=y
+RMNET_
+  CTL=y
+  IPA3=y
+  # CTL_DEBUG is not set
+RMS_
+  GPU_STAT=y
+  ION_STAT=y
+RNDIS_IPA=y
+RPMSG=y
+RPMSG_
+  CHAR=y
+  QCOM_
+    GLINK_
+      NATIVE=y
+      SMEM=y
+      SPSS=y
+      # RPM is not set
+      # SPI is not set
+    # SMD is not set
+  # VIRTIO is not set
+RPS=y
+RSC_
+  APP_LAUNCH_BOOST=y
+  BINDER_
+    EVENT_NOTI=y
+    OPTIMIZATION=y
+  BOOST_TASKKILL=y
+  CGROUP=y
+  COLOCATION_SYNC=y
+  CPU_TOP=y
+  DROP_
+    MMAP_
+      SEM_
+        DEBUG=2
+        IN_
+          MADVISE=y
+          MKWRITE=y
+          SHOWMAP=y
+        IO_DECAY=y
+  FAST_PAGERECLAIM=y
+  FIX_
+    BINDER_PRIORITY_LOSS=y
+    CPU_HOTPLUG_FAIL=y
+    TASK_SUSPEND_DEADLOCK=y
+  FREEZER=y
+  FUTEX_
+    BLOCKCHAIN=y
+    # BLOCKCHAIN_DEBUG is not set
+  GPU_OOM=y
+  IOLIMIT=y
+  ISOLATE_
+    BORD_SIZE_MB=0
+    SORD_SIZE_MB=0
+  KSWAPD_
+    FORCE_SLEEP=y
+    IMPROVE=y
+  LOCK_
+    BOOST=y
+    BOOST_
+      FOR_PRI_INV=y
+      FUTEX=y
+      OPT_SCHED_LATENCY=y
+      RWSEM_
+        READER_
+          MUTEX_
+            AND_
+              OTHER=y
+              # OTHER_DEBUG is not set
+      # STAT is not set
+      # TRACK_DEBUG is not set
+  LPM_MANAGER=y
+  MEM_
+    DEFRAG=y
+    MON=y
+    PRIORITY=y
+    STAT=y
+  MON_CPU_HOTPLUG=y
+  OPT_
+    FS_INLINE_DATA_FOR_PAGECACHE=y
+    KGSL_POOL=y
+  RCU_
+    LOCK_INLINE=y
+    # UNLOCK_INLINE is not set
+  SHOW_
+    GPUCLK=y
+    IO_SCHEDULE_IN_SYSTRACE=y
+  SVP_TASK_SCHEDULE=y
+  TASK_CPU_USAGE=y
+  THREAD_BOOST=y
+  UID_IO=y
+  V2=y
+  V2_CPU_CAP_NOTIFY=y
+  VAUDIT=y
+  ZRAM=y
+  ZRAM_SWAPPINESS=y
+  # CHECK_LMK is not set
+  # ION_OPT is not set
+  # NEW_FIX_SPF_DEADLOCK is not set
+  # PFREFETCH_PAGE_FAULT is not set
+  # PROC_COMPRESS is not set
+RSEQ=y
+RTC_
+  CLASS=y
+  DRV_
+    PM8XXX=y
+    # ABB5ZES3 is not set
+    # ABX80X is not set
+    # BQ32K is not set
+    # BQ4802 is not set
+    # DS1286 is not set
+    # DS1302 is not set
+    # DS1305 is not set
+    # DS1307 is not set
+    # DS1343 is not set
+    # DS1347 is not set
+    # DS1374 is not set
+    # DS1390 is not set
+    # DS1511 is not set
+    # DS1553 is not set
+    # DS1672 is not set
+    # DS1685_FAMILY is not set
+    # DS1742 is not set
+    # DS2404 is not set
+    # DS3232 is not set
+    # EM3027 is not set
+    # FM3130 is not set
+    # FTRTC010 is not set
+    # HID_SENSOR_TIME is not set
+    # HYM8563 is not set
+    # ISL12022 is not set
+    # ISL12026 is not set
+    # ISL1208 is not set
+    # M41T80 is not set
+    # M41T93 is not set
+    # M41T94 is not set
+    # M48T35 is not set
+    # M48T59 is not set
+    # M48T86 is not set
+    # MAX6900 is not set
+    # MAX6902 is not set
+    # MAX6916 is not set
+    # MCP795 is not set
+    # MSM6242 is not set
+    # PCF2123 is not set
+    # PCF2127 is not set
+    # PCF85063 is not set
+    # PCF8523 is not set
+    # PCF85363 is not set
+    # PCF8563 is not set
+    # PCF8583 is not set
+    # PL030 is not set
+    # PL031 is not set
+    # R7301 is not set
+    # R9701 is not set
+    # RP5C01 is not set
+    # RS5C348 is not set
+    # RS5C372 is not set
+    # RV3029C2 is not set
+    # RV8803 is not set
+    # RX4581 is not set
+    # RX6110 is not set
+    # RX8010 is not set
+    # RX8025 is not set
+    # RX8581 is not set
+    # S35390A is not set
+    # SNVS is not set
+    # STK17TA8 is not set
+    # TEST is not set
+    # V3020 is not set
+    # X1205 is not set
+    # ZYNQMP is not set
+  HCTOSYS=y
+  HCTOSYS_DEVICE="rtc0"
+  I2C_AND_SPI=y
+  INTF_
+    DEV=y
+    PROC=y
+    SYSFS=y
+    # DEV_UIE_EMUL is not set
+  LIB=y
+  NVMEM=y
+  SYSTOHC=y
+  SYSTOHC_DEVICE="rtc0"
+  # DEBUG is not set
+RT_
+  MUTEXES=y
+  # GROUP_SCHED is not set
+RUNTIME_TESTING_MENU=y
+RWSEM_
+  PRIO_AWARE=y
+  SPIN_ON_OWNER=y
+  XCHGADD_ALGORITHM=y
+SBITMAP=y
+SCHEDSTATS=y
+SCHED_
+  AUTOGROUP=y
+  CORE_CTL=y
+  DEBUG=y
+  HRTICK=y
+  INFO=y
+  MC=y
+  TUNE=y
+  WALT=y
+  # SMT is not set
+  # STACK_END_CHECK is not set
+  # TRACER is not set
+SCSI=y
+SCSI_
+  CONSTANTS=y
+  DMA=y
+  LOGGING=y
+  LOWLEVEL=y
+  MOD=y
+  PROC_FS=y
+  SCAN_ASYNC=y
+  UFSHCD=y
+  UFSHCD_
+    CMD_LOGGING=y
+    PLATFORM=y
+    # PCI is not set
+  UFS_
+    CRYPTO=y
+    CRYPTO_QTI=y
+    QCOM=y
+    # DWC_TC_PLATFORM is not set
+  3W_ (is not set)
+    9XXX
+    SAS
+  # AACRAID is not set
+  # ACARD is not set
+  # ADVANSYS is not set
+  # AIC79XX is not set
+  # AIC7XXX is not set
+  # AIC94XX is not set
+  # AM53C974 is not set
+  # ARCMSR is not set
+  # BNX2_ISCSI is not set
+  # CXGB3_ISCSI is not set
+  # CXGB4_ISCSI is not set
+  # DC395x is not set
+  # DEBUG is not set
+  # DH is not set
+  # DMX3191D is not set
+  # ESAS2R is not set
+  # FC_ATTRS is not set
+  # HPSA is not set
+  # HPTIOP is not set
+  # INIA100 is not set
+  # INITIO is not set
+  # IPS is not set
+  # ISCSI_ATTRS is not set
+  # LOWLEVEL_PCMCIA is not set
+  # MPT2SAS is not set
+  # MPT3SAS is not set
+  # MQ_DEFAULT is not set
+  # MVSAS is not set
+  # MVUMI is not set
+  # OSD_INITIATOR is not set
+  # PM8001 is not set
+  # PMCRAID is not set
+  # QLA_ISCSI is not set
+  # QLOGIC_1280 is not set
+  SAS_ (is not set)
+    ATTRS
+    LIBSAS
+  # SMARTPQI is not set
+  # SNIC is not set
+  # SPI_ATTRS is not set
+  # SRP_ATTRS is not set
+  # STEX is not set
+  # SYM53C8XX_2 is not set
+  # WD719X is not set
+SCTP_
+  COOKIE_
+    HMAC_
+      MD5=y
+      # SHA1 is not set
+  DEFAULT_
+    COOKIE_
+      HMAC_
+        MD5=y
+        # NONE is not set
+        # SHA1 is not set
+  # DBG_OBJCNT is not set
+SDCARD_FS=y
+SECCOMP=y
+SECCOMP_FILTER=y
+SECTION_MISMATCH_WARN_ONLY=y
+SECURITY=y
+SECURITYFS=y
+SECURITY_
+  APPARMOR=y
+  APPARMOR_
+    BOOTPARAM_VALUE=0
+    HASH=y
+    HASH_DEFAULT=y
+    # DEBUG is not set
+  NETWORK=y
+  PATH=y
+  PERF_EVENTS_RESTRICT=y
+  SELINUX=y
+  SELINUX_
+    AVC_STATS=y
+    CHECKREQPROT_VALUE=0
+    DEVELOP=y
+    SIDTAB_HASH_BITS=9
+    # BOOTPARAM is not set
+    # DISABLE is not set
+  SMACK=y
+  # DMESG_RESTRICT is not set
+  # LOADPIN is not set
+  # NETWORK_XFRM is not set
+  SMACK_ (is not set)
+    APPEND_SIGNALS
+    BRINGUP
+    NETFILTER
+  # TOMOYO is not set
+  # YAMA is not set
+SEC_
+  NFC=y
+  NFC_
+    ESE_PWR=y
+    IF_
+      I2C=y
+      # I2C_GPIO is not set
+      # UART is not set
+    PRODUCT_
+      N5=y
+      # N3 is not set
+    WAKE_LOCK=y
+    # DEDICATED_CLK is not set
+    # GPIO_CLK is not set
+    # LDO_EN is not set
+    # PMIC_LDO is not set
+SELECT_MEMORY_MODEL=y
+SENSORS_
+  SSC=y
+  # AD7314 is not set
+  # AD7414 is not set
+  # AD7418 is not set
+  # ADC128D818 is not set
+  # ADCXX is not set
+  # ADM1021 is not set
+  # ADM1025 is not set
+  # ADM1026 is not set
+  # ADM1029 is not set
+  # ADM1031 is not set
+  # ADM9240 is not set
+  # ADS1015 is not set
+  # ADS7828 is not set
+  # ADS7871 is not set
+  # ADT7310 is not set
+  # ADT7410 is not set
+  # ADT7411 is not set
+  # ADT7462 is not set
+  # ADT7470 is not set
+  # ADT7475 is not set
+  # AMC6821 is not set
+  # APDS990X is not set
+  # ASC7621 is not set
+  # ASPEED is not set
+  # ATXP1 is not set
+  # BH1770 is not set
+  # DME1737 is not set
+  # DS1621 is not set
+  # DS620 is not set
+  # EMC1403 is not set
+  # EMC2103 is not set
+  # EMC6W201 is not set
+  # F71805F is not set
+  # F71882FG is not set
+  # F75375S is not set
+  # G760A is not set
+  # G762 is not set
+  # GL518SM is not set
+  # GL520SM is not set
+  # GPIO_FAN is not set
+  # HIH6130 is not set
+  HMC5843_ (is not set)
+    I2C
+    SPI
+  # I5K_AMB is not set
+  # IIO_HWMON is not set
+  # INA209 is not set
+  # INA2XX is not set
+  # INA3221 is not set
+  # ISL29018 is not set
+  # ISL29028 is not set
+  # IT87 is not set
+  # JC42 is not set
+  # LINEAGE is not set
+  LIS3_ (is not set)
+    I2C
+    SPI
+  # LM63 is not set
+  # LM70 is not set
+  # LM73 is not set
+  # LM75 is not set
+  # LM77 is not set
+  # LM78 is not set
+  # LM80 is not set
+  # LM83 is not set
+  # LM85 is not set
+  # LM87 is not set
+  # LM90 is not set
+  # LM92 is not set
+  # LM93 is not set
+  # LM95234 is not set
+  # LM95241 is not set
+  # LM95245 is not set
+  # LTC2945 is not set
+  # LTC2990 is not set
+  # LTC4151 is not set
+  # LTC4215 is not set
+  # LTC4222 is not set
+  # LTC4245 is not set
+  # LTC4260 is not set
+  # LTC4261 is not set
+  # MAX1111 is not set
+  # MAX16065 is not set
+  # MAX1619 is not set
+  # MAX1668 is not set
+  # MAX197 is not set
+  # MAX31722 is not set
+  # MAX31790 is not set
+  # MAX6621 is not set
+  # MAX6639 is not set
+  # MAX6642 is not set
+  # MAX6650 is not set
+  # MAX6697 is not set
+  # MCP3021 is not set
+  # NCT6683 is not set
+  # NCT6775 is not set
+  # NCT7802 is not set
+  # NCT7904 is not set
+  # NPCM7XX is not set
+  # NTC_THERMISTOR is not set
+  # PC87360 is not set
+  # PC87427 is not set
+  # PCF8591 is not set
+  # POWR1220 is not set
+  # PWM_FAN is not set
+  # SHT15 is not set
+  # SHT21 is not set
+  # SHT3x is not set
+  # SHTC1 is not set
+  # SIS5595 is not set
+  # SMM665 is not set
+  # SMSC47B397 is not set
+  # SMSC47M1 is not set
+  # SMSC47M192 is not set
+  # STTS751 is not set
+  # TC654 is not set
+  # TC74 is not set
+  # THMC50 is not set
+  # TMP102 is not set
+  # TMP103 is not set
+  # TMP108 is not set
+  # TMP401 is not set
+  # TMP421 is not set
+  # TSL2550 is not set
+  # TSL2563 is not set
+  # VIA686A is not set
+  # VT1211 is not set
+  # VT8231 is not set
+  # W83627EHF is not set
+  # W83627HF is not set
+  # W83773G is not set
+  # W83781D is not set
+  # W83791D is not set
+  # W83792D is not set
+  # W83793 is not set
+  # W83795 is not set
+  # W83L785TS is not set
+  # W83L786NG is not set
+SERIAL_
+  CORE=y
+  CORE_CONSOLE=y
+  EARLYCON=y
+  MSM_
+    GENI=y
+    GENI_
+      CONSOLE=y
+      HALF_SAMPLING=y
+      # EARLY_CONSOLE is not set
+    # HS is not set
+  # 8250 is not set
+  ALTERA_ (is not set)
+    JTAGUART
+    UART
+  AMBA_ (is not set)
+    PL010
+    PL011
+  # ARC is not set
+  # CONEXANT_DIGICOLOR is not set
+  # DEV_BUS is not set
+  # EARLYCON_ARM_SEMIHOST is not set
+  # FSL_LPUART is not set
+  # IFX6X60 is not set
+  # JSM is not set
+  # MAX3100 is not set
+  # MAX310X is not set
+  # MSM is not set
+  # NONSTANDARD is not set
+  # RP2 is not set
+  # SC16IS7XX is not set
+  # SCCNXP is not set
+  # UARTLITE is not set
+  # XILINX_PS_UART is not set
+SERIO=y
+SERIO_
+  LIBPS2=y
+  # ALTERA_PS2 is not set
+  # AMBAKMI is not set
+  # APBPS2 is not set
+  # ARC_PS2 is not set
+  # GPIO_PS2 is not set
+  # PCIPS2 is not set
+  # PS2MULT is not set
+  # RAW is not set
+  # SERPORT is not set
+SETEND_EMULATION=y
+SETUP_SSR_NOTIF_TIMEOUTS=y
+SGL_ALLOC=y
+SG_POOL=y
+SHMEM=y
+SHRINKER_PROXY=y
+SIGNALFD=y
+SKY2=y
+SLAB_
+  FREELIST_
+    HARDENED=y
+    RANDOM=y
+  MERGE_DEFAULT=y
+SLA_STAIC_COLLECT=y
+SLHC=y
+SLIMBUS=y
+SLIMBUS_
+  MSM_
+    NGD=y
+    # CTRL is not set
+SLUB=y
+SLUB_
+  CPU_PARTIAL=y
+  DEBUG=y
+  MIRROR=y
+  DEBUG_ (is not set)
+    ON
+    PANIC_ON
+  # MEMCG_SYSFS_ON is not set
+  # MIRROR_TEST is not set
+  # STATS is not set
+SMP=y
+SMSC911X=y
+SND=y
+SND_
+  COMPRESS_OFFLOAD=y
+  DRIVERS=y
+  DYNAMIC_MINORS=y
+  HDA_
+    PREALLOC_SIZE=64
+    # INTEL is not set
+  HWDEP=y
+  JACK=y
+  JACK_INPUT_DEV=y
+  MAX_CARDS=32
+  PCI=y
+  PCM=y
+  PCM_
+    ELD=y
+    IEC958=y
+    TIMER=y
+  PROC_FS=y
+  RAWMIDI=y
+  SOC=y
+  SOC_
+    COMPRESS=y
+    HDMI_CODEC=y
+    I2C_AND_SPI=y
+    # AC97_CODEC is not set
+    # ADAU1701 is not set
+    ADAU1761_ (is not set)
+      I2C
+      SPI
+    # ADAU7002 is not set
+    # AK4104 is not set
+    # AK4458 is not set
+    # AK4554 is not set
+    # AK4613 is not set
+    # AK4642 is not set
+    # AK5386 is not set
+    # AK5558 is not set
+    # ALC5623 is not set
+    # AMD_ACP is not set
+    # BD28623 is not set
+    # BT_SCO is not set
+    # CS35L32 is not set
+    # CS35L33 is not set
+    # CS35L34 is not set
+    # CS35L35 is not set
+    # CS4265 is not set
+    # CS4270 is not set
+    CS4271_ (is not set)
+      I2C
+      SPI
+    # CS42L42 is not set
+    # CS42L51_I2C is not set
+    # CS42L52 is not set
+    # CS42L56 is not set
+    # CS42L73 is not set
+    # CS42XX8_I2C is not set
+    # CS43130 is not set
+    # CS4349 is not set
+    # CS53L30 is not set
+    # ES7134 is not set
+    # ES7241 is not set
+    # ES8316 is not set
+    ES8328_ (is not set)
+      I2C
+      SPI
+    FSL_ (is not set)
+      ASRC
+      ESAI
+      SAI
+      SPDIF
+      SSI
+    # GTM601 is not set
+    # IMG is not set
+    # IMX_AUDMUX is not set
+    # INNO_RK3036 is not set
+    # MAX9759 is not set
+    # MAX98373 is not set
+    # MAX98504 is not set
+    # MAX9860 is not set
+    # MAX9867 is not set
+    # MAX98927 is not set
+    MSM8916_ (is not set)
+      WCD_
+        ANALOG
+        DIGITAL
+    # MT6351 is not set
+    # NAU8540 is not set
+    # NAU8810 is not set
+    # NAU8824 is not set
+    # PCM1681 is not set
+    # PCM1789_I2C is not set
+    PCM179X_ (is not set)
+      I2C
+      SPI
+    PCM186X_ (is not set)
+      I2C
+      SPI
+    PCM3168A_ (is not set)
+      I2C
+      SPI
+    PCM512x_ (is not set)
+      I2C
+      SPI
+    # QCOM is not set
+    # RT5616 is not set
+    # RT5631 is not set
+    # SGTL5000 is not set
+    # SIMPLE_AMPLIFIER is not set
+    # SIRF_AUDIO_CODEC is not set
+    # SPDIF is not set
+    # SSM2305 is not set
+    SSM2602_ (is not set)
+      I2C
+      SPI
+    # SSM4567 is not set
+    # STA32X is not set
+    # STA350 is not set
+    # STI_SAS is not set
+    # TAS2552 is not set
+    # TAS5086 is not set
+    # TAS571X is not set
+    # TAS5720 is not set
+    # TAS6424 is not set
+    # TDA7419 is not set
+    # TFA9879 is not set
+    TLV320AIC23_ (is not set)
+      I2C
+      SPI
+    # TLV320AIC31XX is not set
+    TLV320AIC32X4_ (is not set)
+      I2C
+      SPI
+    # TLV320AIC3X is not set
+    # TPA6130A2 is not set
+    # TS3A227E is not set
+    # TSCS42XX is not set
+    # TSCS454 is not set
+    # WM8510 is not set
+    # WM8523 is not set
+    # WM8524 is not set
+    # WM8580 is not set
+    # WM8711 is not set
+    # WM8728 is not set
+    # WM8731 is not set
+    # WM8737 is not set
+    # WM8741 is not set
+    # WM8750 is not set
+    # WM8753 is not set
+    # WM8770 is not set
+    # WM8776 is not set
+    # WM8782 is not set
+    WM8804_ (is not set)
+      I2C
+      SPI
+    # WM8903 is not set
+    # WM8960 is not set
+    # WM8962 is not set
+    # WM8974 is not set
+    # WM8978 is not set
+    # WM8985 is not set
+    # XTFPGA_I2S is not set
+    # ZX_AUD96P22 is not set
+  SPI=y
+  SUPPORT_OLD_API=y
+  TIMER=y
+  USB=y
+  USB_
+    AUDIO=y
+    AUDIO_QMI=y
+    # 6FIRE is not set
+    # CAIAQ is not set
+    # HIFACE is not set
+    # POD is not set
+    # PODHD is not set
+    # TONEPORT is not set
+    # UA101 is not set
+    # VARIAX is not set
+  VERBOSE_
+    PROCFS=y
+    # PRINTK is not set
+  # AD1889 is not set
+  # ALOOP is not set
+  # ATIIXP is not set
+  # ATIIXP_MODEM is not set
+  # ATMEL_SOC is not set
+  # AU8810 is not set
+  # AU8820 is not set
+  # AU8830 is not set
+  AUDIO_ (is not set)
+    GRAPH_
+      CARD
+      SCU_CARD
+  # AW2 is not set
+  # BCD2000 is not set
+  # BT87X is not set
+  # CA0106 is not set
+  # CMIPCI is not set
+  # CS4281 is not set
+  # CS46XX is not set
+  # CTXFI is not set
+  # DARLA20 is not set
+  # DARLA24 is not set
+  # DEBUG is not set
+  # DESIGNWARE_I2S is not set
+  # DUMMY is not set
+  # ECHO3G is not set
+  # ENS1370 is not set
+  # ENS1371 is not set
+  # FM801 is not set
+  # GINA20 is not set
+  # GINA24 is not set
+  # HDSP is not set
+  # HDSPM is not set
+  # HRTIMER is not set
+  # I2S_HI6210_I2S is not set
+  # ICE1724 is not set
+  # INDIGO is not set
+  # INDIGODJ is not set
+  # INDIGODJX is not set
+  # INDIGOIO is not set
+  # INDIGOIOX is not set
+  # INTEL8X0 is not set
+  # INTEL8X0M is not set
+  # KORG1212 is not set
+  # LAYLA20 is not set
+  # LAYLA24 is not set
+  # LOLA is not set
+  # LX6464ES is not set
+  # MIA is not set
+  # MIXART is not set
+  # MONA is not set
+  # MPU401 is not set
+  # MTPAV is not set
+  # NM256 is not set
+  # OSSEMUL is not set
+  # OXYGEN is not set
+  # PCXHR is not set
+  # RIPTIDE is not set
+  # RME32 is not set
+  # RME96 is not set
+  # RME9652 is not set
+  # SE6X is not set
+  # SEQUENCER is not set
+  # SERIAL_U16550 is not set
+  SIMPLE_ (is not set)
+    CARD
+    SCU_CARD
+  # VIA82XX is not set
+  # VIA82XX_MODEM is not set
+  # VIRTUOSO is not set
+  # VX222 is not set
+  # YMFPCI is not set
+SOCIONEXT_SYNQUACER_PREITS=y
+SOCKEV_NLMCAST=y
+SOCK_CGROUP_DATA=y
+SOC_
+  BUS=y
+  # BRCMSTB is not set
+  # CAMERA is not set
+  # TI is not set
+SOUND=y
+SPARSEMEM=y
+SPARSEMEM_
+  EXTREME=y
+  MANUAL=y
+  VMEMMAP=y
+  VMEMMAP_ENABLE=y
+SPARSE_IRQ=y
+SPECULATIVE_PAGE_FAULT=y
+SPI=y
+SPI_
+  MASTER=y
+  QCOM_GENI=y
+  SPIDEV=y
+  # ALTERA is not set
+  # AXI_SPI_ENGINE is not set
+  # BITBANG is not set
+  # CADENCE is not set
+  # DEBUG is not set
+  # DESIGNWARE is not set
+  # FSL_SPI is not set
+  # GPIO is not set
+  # LOOPBACK_TEST is not set
+  # MEM is not set
+  # OC_TINY is not set
+  # PL022 is not set
+  # PXA2XX is not set
+  # QUP is not set
+  # ROCKCHIP is not set
+  # SC18IS602 is not set
+  # SLAVE is not set
+  # THUNDERX is not set
+  # TLE62X0 is not set
+  # XCOMM is not set
+  # XILINX is not set
+  # ZYNQMP_GQSPI is not set
+SPLIT_PTLOCK_CPUS=4
+SPMI=y
+SPMI_
+  MSM_
+    PMIC_
+      ARB=y
+      ARB_DEBUG=y
+  PMIC_CLKDIV=y
+SPS=y
+SPS_
+  SUPPORT_
+    NDP_BAM=y
+    # BAMDMA is not set
+SRCU=y
+SSB_POSSIBLE=y
+SSR_
+  SUBSYS_NOTIF_TIMEOUT=20000
+  SYSMON_NOTIF_TIMEOUT=20000
+STACKPROTECTOR=y
+STACKPROTECTOR_STRONG=y
+STACKTRACE=y
+STACKTRACE_SUPPORT=y
+STAGING=y
+STANDALONE=y
+STATIC_
+  USERMODEHELPER=y
+  USERMODEHELPER_PATH="/system/bin/vivo_coredump"
+STM=y
+STM32l011X4=y
+STP=y
+STRICT_
+  KERNEL_RWX=y
+  MODULE_RWX=y
+SUSPEND=y
+SUSPEND_
+  FREEZER=y
+  # SKIP_SYNC is not set
+SWAP=y
+SWIOTLB=y
+SWPHY=y
+SWP_EMULATION=y
+SYNC_FILE=y
+SYN_COOKIES=y
+SYSCTL=y
+SYSCTL_
+  EXCEPTION_TRACE=y
+  # SYSCALL is not set
+SYSFS=y
+SYSFS_
+  SYSCALL=y
+  # DEPRECATED is not set
+SYSTEM_
+  DATA_VERIFICATION=y
+  TRUSTED_
+    KEYRING=y
+    KEYS=""
+  # BLACKLIST_KEYRING is not set
+  # EXTRA_CERTIFICATE is not set
+SYS_SUPPORTS_HUGETLBFS=y
+TABLET_
+  USB_
+    ACECAD=y
+    AIPTEK=y
+    GTCO=y
+    HANWANG=y
+    KBTAB=y
+    # PEGASUS is not set
+  # SERIAL_WACOM4 is not set
+TASKSTATS=y
+TASKS_RCU=y
+TASK_
+  DELAY_ACCT=y
+  IO_ACCOUNTING=y
+  XACCT=y
+TCP_
+  CONG_
+    CUBIC=y
+    # ADVANCED is not set
+  # MD5SIG is not set
+TEXTSEARCH=y
+TEXTSEARCH_
+  BM=y
+  FSM=y
+  KMP=y
+THERMAL=y
+THERMAL_
+  DEFAULT_
+    GOV_
+      STEP_WISE=y
+      # FAIR_SHARE is not set
+      # POWER_ALLOCATOR is not set
+      # USER_SPACE is not set
+  EMERGENCY_POWEROFF_DELAY_MS=0
+  GOV_
+    LOW_LIMITS=y
+    STEP_WISE=y
+    USER_SPACE=y
+    # BANG_BANG is not set
+    # FAIR_SHARE is not set
+    # POWER_ALLOCATOR is not set
+  HWMON=y
+  OF=y
+  TSENS=y
+  WRITABLE_TRIPS=y
+  # EMULATION is not set
+  # STATISTICS is not set
+THREAD_INFO_IN_TASK=y
+TICK_
+  CPU_ACCOUNTING=y
+  ONESHOT=y
+TIMERFD=y
+TIMER_
+  OF=y
+  PROBE=y
+TMPFS=y
+TMPFS_
+  POSIX_ACL=y
+  XATTR=y
+TOUCHSCREEN_
+  FTS=y
+  FTS_DIRECTORY="focaltech_touch"
+  PROPERTIES=y
+  ST=y
+  ST_I2C="st"
+  SYNAPTICS_
+    DSX=y
+    DSX_
+      CORE=y
+      FW_
+        UPDATE=y
+        UPDATE_EXTRA_SYSFS=y
+      I2C=y
+      RMI_
+        DEV=y
+        # HID_I2C is not set
+      TEST_REPORTING=y
+      # ACTIVE_PEN is not set
+      # DEBUG is not set
+      # GESTURE is not set
+      # PROXIMITY is not set
+      # SPI is not set
+      # VIDEO is not set
+    TCM=y
+    TCM_
+      CORE=y
+      DEVICE=y
+      DIAGNOSTICS=y
+      I2C=y
+      TOUCH=y
+      # RECOVERY is not set
+      # REFLASH is not set
+      # SPI is not set
+      # TESTING is not set
+      # ZEROFLASH is not set
+  # AD7877 is not set
+  # AD7879 is not set
+  # ADC is not set
+  # ADS7846 is not set
+  # AR1021_I2C is not set
+  # ATMEL_MXT is not set
+  # AUO_PIXCIR is not set
+  # BU21013 is not set
+  # BU21029 is not set
+  # CHIPONE_ICN8318 is not set
+  # CY8CTMG110 is not set
+  # CYTTSP4_CORE is not set
+  # CYTTSP_CORE is not set
+  # DYNAPRO is not set
+  # EDT_FT5X06 is not set
+  # EETI is not set
+  # EGALAX is not set
+  # EGALAX_SERIAL is not set
+  # EKTF2127 is not set
+  # ELAN is not set
+  # ELO is not set
+  # EXC3000 is not set
+  # FUJITSU is not set
+  # GOODIX is not set
+  # GUNZE is not set
+  # HAMPSHIRE is not set
+  # HIDEEP is not set
+  # ILI210X is not set
+  # IMX6UL_TSC is not set
+  # INEXIO is not set
+  # MAX11801 is not set
+  # MCS5000 is not set
+  # MELFAS_MIP4 is not set
+  # MK712 is not set
+  # MMS114 is not set
+  # MTOUCH is not set
+  # NT36XXX is not set
+  # PENMOUNT is not set
+  # PIXCIR is not set
+  # RM_TS is not set
+  # ROHM_BU21023 is not set
+  # S6SY761 is not set
+  # SILEAD is not set
+  # SIS_I2C is not set
+  # ST1232 is not set
+  # STMFTS is not set
+  # SUR40 is not set
+  # SURFACE3_SPI is not set
+  # SX8654 is not set
+  # TOUCHIT213 is not set
+  # TOUCHRIGHT is not set
+  # TOUCHWIN is not set
+  # TPS6507X is not set
+  # TSC2004 is not set
+  # TSC2005 is not set
+  # TSC2007 is not set
+  # TSC_SERIO is not set
+  # USB_COMPOSITE is not set
+  WACOM_ (is not set)
+    I2C
+    W8001
+  # WDT87XX_I2C is not set
+  # ZET6223 is not set
+  # ZFORCE is not set
+TRACEPOINTS=y
+TRACE_
+  CLOCK=y
+  IRQFLAGS_SUPPORT=y
+  # EVAL_MAP_FILE is not set
+  # SINK is not set
+TRACING=y
+TRACING_
+  EVENTS_GPIO=y
+  SUPPORT=y
+TREE_SRCU=y
+TTY=y
+TTY_
+  FLUSH_LOCAL_ECHO=y
+  # PRINTK is not set
+TUN=y
+TYPEC=y
+UEVENT_
+  HELPER=y
+  HELPER_PATH=""
+UFSFEATURE=y
+UFSHID=y
+UFSHPB=y
+UFSSID=y
+UFSTW=y
+UFSTW_IGNORE_GUARANTEE_BIT=y
+UFS_
+  IO_STATISTICS=y
+  IRQ_AFFINITY=y
+  # FS is not set
+UHID=y
+UID16=y
+UID_
+  SYS_
+    STATS=y
+    # STATS_DEBUG is not set
+UIO=y
+UNINLINE_SPIN_UNLOCK=y
+UNIX=y
+UNIX98_PTYS=y
+UPROBES=y
+UPROBE_EVENTS=y
+USB=y
+USB_
+  ACM=y
+  ANNOUNCE_NEW_DEVICES=y
+  ARCH_HAS_HCD=y
+  ARMLINUX=y
+  BAM=y
+  BELKIN=y
+  COMMON=y
+  CONFIGFS=y
+  CONFIGFS_
+    ACM=y
+    F_
+      ACC=y
+      AUDIO_SRC=y
+      CCID=y
+      CDEV=y
+      DIAG=y
+      FS=y
+      GSI=y
+      HID=y
+      MIDI=y
+      MTP=y
+      PTP=y
+      QDSS=y
+      UAC2=y
+      # LB_SS is not set
+      # PRINTER is not set
+      # UAC1 is not set
+      # UAC1_LEGACY is not set
+      # UVC is not set
+    MASS_STORAGE=y
+    NCM=y
+    SERIAL=y
+    UEVENT=y
+    # ECM is not set
+    # ECM_SUBSET is not set
+    # EEM is not set
+    # OBEX is not set
+    # QCRNDIS is not set
+    # RMNET_BAM is not set
+    # RNDIS is not set
+  DEFAULT_PERSIST=y
+  DWC3=y
+  DWC3_
+    DUAL_ROLE=y
+    HAPS=y
+    MSM=y
+    OF_SIMPLE=y
+    QCOM=y
+    # GADGET is not set
+    # HOST is not set
+  EHCI_
+    HCD=y
+    HCD_PLATFORM=y
+    PCI=y
+    TT_NEWSCHED=y
+    # ROOT_HUB_TT is not set
+  EHSET_TEST_FIXTURE=y
+  F_
+    ACC=y
+    ACM=y
+    AUDIO_SRC=y
+    CCID=y
+    CDEV=y
+    DIAG=y
+    FS=y
+    GSI=y
+    HID=y
+    MASS_STORAGE=y
+    MIDI=y
+    MTP=y
+    NCM=y
+    PTP=y
+    QDSS=y
+    SERIAL=y
+    UAC2=y
+  GADGET=y
+  GADGET_
+    STORAGE_NUM_BUFFERS=2
+    VBUS_DRAW=900
+    # DEBUG is not set
+    # DEBUG_FILES is not set
+    # XILINX is not set
+  GSPCA=m
+  HID=y
+  HIDDEV=y
+  ISP1760=y
+  ISP1760_
+    HCD=y
+    HOST_ROLE=y
+    # DUAL_ROLE is not set
+    # GADGET_ROLE is not set
+  LAN78XX=y
+  LIBCOMPOSITE=y
+  LINK_LAYER_TEST=y
+  MSM_SSPHY_QMP=y
+  NET_
+    AX88179_178A=y
+    AX8817X=y
+    CDCETHER=y
+    CDC_
+      NCM=y
+      SUBSET=y
+      SUBSET_ENABLE=y
+      # EEM is not set
+      # MBIM is not set
+    DRIVERS=y
+    NET1080=y
+    ZAURUS=y
+    # CH9200 is not set
+    # CX82310_ETH is not set
+    # DM9601 is not set
+    # GL620A is not set
+    # HUAWEI_CDC_NCM is not set
+    # INT51X1 is not set
+    # KALMIA is not set
+    # MCS7830 is not set
+    # PLUSB is not set
+    # QMI_WWAN is not set
+    RNDIS_ (is not set)
+      HOST
+      WLAN
+    # SMSC75XX is not set
+    # SMSC95XX is not set
+    # SR9700 is not set
+    # SR9800 is not set
+  OHCI_
+    HCD=y
+    HCD_
+      PCI=y
+      PLATFORM=y
+    LITTLE_ENDIAN=y
+  PCI=y
+  PD=y
+  PD_POLICY=y
+  PHY=y
+  QCOM_EMU_PHY=y
+  REDRIVER_NB7VPQ904M=y
+  RNDIS=y
+  RTL8152=y
+  SERIAL=y
+  SERIAL_
+    CP210X=y
+    FTDI_SIO=y
+    # AIRCABLE is not set
+    # ARK3116 is not set
+    # BELKIN is not set
+    # CH341 is not set
+    # CONSOLE is not set
+    # CYBERJACK is not set
+    # CYPRESS_M8 is not set
+    # DEBUG is not set
+    # DIGI_ACCELEPORT is not set
+    # EDGEPORT is not set
+    # EDGEPORT_TI is not set
+    # EMPEG is not set
+    # F81232 is not set
+    # F8153X is not set
+    # GARMIN is not set
+    # GENERIC is not set
+    # IPAQ is not set
+    # IPW is not set
+    # IR is not set
+    # IUU is not set
+    # KEYSPAN is not set
+    # KEYSPAN_PDA is not set
+    # KLSI is not set
+    # KOBIL_SCT is not set
+    # MCT_U232 is not set
+    # METRO is not set
+    # MOS7720 is not set
+    # MOS7840 is not set
+    # MXUPORT is not set
+    # NAVMAN is not set
+    # OMNINET is not set
+    # OPTICON is not set
+    # OPTION is not set
+    # OTI6858 is not set
+    # PL2303 is not set
+    # QCAUX is not set
+    # QT2 is not set
+    # QUALCOMM is not set
+    # SAFE is not set
+    # SIERRAWIRELESS is not set
+    # SIMPLE is not set
+    # SPCP8X5 is not set
+    # SSU100 is not set
+    # SYMBOL is not set
+    # TI is not set
+    # UPD78F0730 is not set
+    # VISOR is not set
+    # WHITEHEAT is not set
+    # WISHBONE is not set
+    # XIRCOM is not set
+    # XSENS_MT is not set
+  STORAGE=y
+  SUPPORT=y
+  USBNET=y
+  U_
+    AUDIO=y
+    ETHER=y
+    SERIAL=y
+  VIDEO_
+    CLASS=y
+    CLASS_INPUT_EVDEV=y
+  XHCI_
+    HCD=y
+    PCI=y
+    PLATFORM=y
+    # DBGCAP is not set
+  # ADUTUX is not set
+  # ALI_M5632 is not set
+  # AMD5536UDC is not set
+  # AN2720 is not set
+  # APPLEDISPLAY is not set
+  # BDC_UDC is not set
+  # C67X00_HCD is not set
+  # CATC is not set
+  # CHAOSKEY is not set
+  # CHIPIDEA is not set
+  # CYPRESS_CY7C63 is not set
+  # CYTHERM is not set
+  # DSBR is not set
+  # DUMMY_HCD is not set
+  # DWC2 is not set
+  # DYNAMIC_MINORS is not set
+  # EG20T is not set
+  # EMI26 is not set
+  # EMI62 is not set
+  # EPSON2888 is not set
+  # EZUSB_FX2 is not set
+  FOTG210_ (is not set)
+    HCD
+    UDC
+  # FTDI_ELAN is not set
+  # GL860 is not set
+  # GOKU is not set
+  # GPIO_VBUS is not set
+  # GR_UDC is not set
+  GSPCA_ (is not set)
+    BENQ
+    CONEX
+    CPIA1
+    DTCS033
+    ETOMS
+    FINEPIX
+    JEILINJ
+    JL2005BCD
+    KINECT
+    KONICA
+    MARS
+    MR97310A
+    NW80X
+    OV519
+    OV534
+    OV534_9
+    PAC207
+    PAC7302
+    PAC7311
+    SE401
+    SN9C2028
+    SN9C20X
+    SONIXB
+    SONIXJ
+    SPCA1528
+    SPCA500
+    SPCA501
+    SPCA505
+    SPCA506
+    SPCA508
+    SPCA561
+    SQ905
+    SQ905C
+    SQ930X
+    STK014
+    STK1135
+    STV0680
+    SUNPLUS
+    T613
+    TOPRO
+    TOUPTEK
+    TV8532
+    VC032X
+    VICAM
+    XIRLINK_CIT
+    ZC3XX
+  # HCD_TEST_MODE is not set
+  HSIC_ (is not set)
+    USB3503
+    USB4604
+  # HSO is not set
+  # HUB_USB251XB is not set
+  # IDMOUSE is not set
+  # IOWARRIOR is not set
+  # IPHETH is not set
+  # ISIGHTFW is not set
+  # ISP116X_HCD is not set
+  # ISP1301 is not set
+  # KAWETH is not set
+  # KC2190 is not set
+  # KEENE is not set
+  # LCD is not set
+  # LD is not set
+  # LEDS_TRIGGER_USBPORT is not set
+  # LED_TRIG is not set
+  # LEGOTOWER is not set
+  # M5602 is not set
+  # M66592 is not set
+  # MA901 is not set
+  # MAX3421_HCD is not set
+  # MDC800 is not set
+  # MICROTEK is not set
+  # MON is not set
+  # MR800 is not set
+  # MUSB_HDRC is not set
+  MV_ (is not set)
+    U3D
+    UDC
+  # NET2272 is not set
+  # NET2280 is not set
+  # OTG is not set
+  OTG_ (is not set)
+    BLACKLIST_HUB
+    WHITELIST
+  # OXU210HP_HCD is not set
+  # PEGASUS is not set
+  # PRINTER is not set
+  # PWC is not set
+  # PXA27X is not set
+  # R8A66597 is not set
+  # R8A66597_HCD is not set
+  # RAREMONO is not set
+  # ROLE_SWITCH is not set
+  # RTL8150 is not set
+  # S2255 is not set
+  # SEVSEG is not set
+  # SIERRA_NET is not set
+  # SISUSBVGA is not set
+  # SL811_HCD is not set
+  # SNP_UDC_PLAT is not set
+  # STKWEBCAM is not set
+  STORAGE_ (is not set)
+    ALAUDA
+    CYPRESS_ATACB
+    DATAFAB
+    DEBUG
+    ENE_UB6250
+    FREECOM
+    ISD200
+    JUMPSHOT
+    KARMA
+    ONETOUCH
+    REALTEK
+    SDDR09
+    SDDR55
+    USBAT
+  # STV06XX is not set
+  # SWITCH_FSA9480 is not set
+  # TEST is not set
+  # TMC is not set
+  # TRANCEVIBRATOR is not set
+  # UAS is not set
+  # UHCI_HCD is not set
+  # ULPI is not set
+  # ULPI_BUS is not set
+  # VL600 is not set
+  # WDM is not set
+  # WUSB_CBAF is not set
+  # YUREX is not set
+  # ZD1201 is not set
+  # ZR364XX is not set
+UTS_NS=y
+V4L2_MEM2MEM_DEV=y
+V4L_
+  PLATFORM_DRIVERS=y
+  # MEM2MEM_DRIVERS is not set
+  # TEST_DRIVERS is not set
+VETH=y
+VFAT_FS=y
+VGA_
+  ARB=y
+  ARB_MAX_GPUS=16
+VIDEOBUF2_
+  CORE=y
+  MEMOPS=y
+  V4L2=y
+  VMALLOC=y
+VIDEOMODE_HELPERS=y
+VIDEO_
+  ADV_DEBUG=y
+  DEV=y
+  FIXED_MINOR_RANGES=y
+  V4L2=y
+  V4L2_
+    SUBDEV_API=y
+    VIDEOBUF2_CORE=y
+  # AU0828 is not set
+  # CADENCE is not set
+  # CAFE_CCIC is not set
+  # CPIA2 is not set
+  # CX231XX is not set
+  # EM28XX is not set
+  # MUX is not set
+  # QCOM_CAMSS is not set
+  # USBTV is not set
+  # XILINX is not set
+VIRTIO_
+  MENU=y
+  # MMIO is not set
+  # PCI is not set
+VIVO_
+  BINDER_SPACE=y
+  BLOG=y
+  CMA_DEBUG=y
+  LINUXBSP_EDIT=y
+  LOGGER=y
+  LOST_LOG=y
+  NETWORK_STATS=y
+  PMIC_WDT=y
+  POWER_DEBUG=y
+  SLA_
+    COLLECT=y
+    COLLECT_PROC=y
+  SPI_IR=y
+  STATISTICS_BUSY_TIME=y
+  # BOARDINFO is not set
+  # NFC_FACTORY_SMT_TEST is not set
+VMAP_
+  LAZY_PURGING_FACTOR=32
+  STACK=y
+VM_EVENT_COUNTERS=y
+VSERVICES_
+  BLOCK_
+    CLIENT=y
+    SERVER=y
+  CHAR_DEV=y
+  CLIENT=y
+  LOCK_DEBUG=y
+  OKL4_AXON=y
+  PROTOCOL_
+    BLOCK=y
+    BLOCK_
+      CLIENT=y
+      SERVER=y
+    SERIAL=y
+    SERIAL_
+      CLIENT=y
+      SERVER=y
+  SERIAL=y
+  SERIAL_
+    CLIENT=y
+    SERVER=y
+  SERVER=y
+  SUPPORT=y
+  VTTY_COUNT=8
+  # DEBUG is not set
+  # NAMED_DEVICE is not set
+  # SKELETON_DRIVER is not set
+VT=y
+VT_
+  CONSOLE=y
+  CONSOLE_SLEEP=y
+  # HW_CONSOLE_BINDING is not set
+WANT_DEV_COREDUMP=y
+WCNSS_MEM_PRE_ALLOC=y
+WEXT_
+  CORE=y
+  PRIV=y
+  PROC=y
+  SPY=y
+WIGIG_SENSING_SPI=m
+WIL6210=m
+WIL6210_
+  IPA=y
+  ISR_COR=y
+  PLATFORM_MSM=y
+  WRITE_IOCTL=y
+  # TRACING is not set
+WIRELESS=y
+WIRELESS_
+  EXT=y
+  # RX_MAXIC_MT5725 is not set
+  # WDS is not set
+WLAN=y
+WLAN_
+  VENDOR_
+    ADMTEK=y
+    ATH=y
+    ATMEL=y
+    BROADCOM=y
+    CISCO=y
+    INTEL=y
+    INTERSIL=y
+    MARVELL=y
+    MEDIATEK=y
+    QUANTENNA=y
+    RALINK=y
+    REALTEK=y
+    RSI=y
+    ST=y
+    TI=y
+    ZYDAS=y
+X509_CERTIFICATE_PARSER=y
+XFRM=y
+XFRM_
+  ALGO=y
+  INTERFACE=y
+  IPCOMP=y
+  STATISTICS=y
+  USER=y
+  # MIGRATE is not set
+  # SUB_POLICY is not set
+XPS=y
+ZLIB_
+  DEFLATE=y
+  INFLATE=y
+ZRAM=y
+ZRAM_
+  STRESS_TEST=y
+  # CHECKSUM is not set
+  # DEDUP is not set
+  # WRITEBACK is not set
+ZSMALLOC=y
+ZSMALLOC_STAT=y
+# 6LOWPAN is not set
+# 8139CP is not set
+# 8139TOO is not set
+# ABP060MG is not set
+# ABX500_CORE is not set
+# ACCESSIBILITY is not set
+# ACENIC is not set
+# ACORN_PARTITION is not set
+# AD2S1200 is not set
+# AD2S1210 is not set
+# AD2S90 is not set
+# AD5064 is not set
+# AD525X_DPOT is not set
+# AD5272 is not set
+# AD5360 is not set
+# AD5380 is not set
+# AD5421 is not set
+# AD5446 is not set
+# AD5449 is not set
+# AD5504 is not set
+# AD5592R is not set
+# AD5593R is not set
+# AD5624R_SPI is not set
+# AD5686_SPI is not set
+# AD5696_I2C is not set
+# AD5755 is not set
+# AD5758 is not set
+# AD5761 is not set
+# AD5764 is not set
+# AD5791 is not set
+# AD5933 is not set
+# AD7150 is not set
+# AD7152 is not set
+# AD7192 is not set
+# AD7266 is not set
+# AD7280 is not set
+# AD7291 is not set
+# AD7298 is not set
+# AD7303 is not set
+# AD7476 is not set
+# AD7606 is not set
+# AD7746 is not set
+# AD7766 is not set
+# AD7780 is not set
+# AD7791 is not set
+# AD7793 is not set
+# AD7816 is not set
+# AD7887 is not set
+# AD7923 is not set
+# AD799X is not set
+# AD8366 is not set
+# AD8801 is not set
+# AD9523 is not set
+# AD9832 is not set
+# AD9834 is not set
+# ADAPTEC_STARFIRE is not set
+# ADE7854 is not set
+# ADF4350 is not set
+# ADFS_FS is not set
+# ADIS16080 is not set
+# ADIS16130 is not set
+# ADIS16136 is not set
+# ADIS16201 is not set
+# ADIS16203 is not set
+# ADIS16209 is not set
+# ADIS16240 is not set
+# ADIS16260 is not set
+# ADIS16400 is not set
+# ADIS16480 is not set
+# ADJD_S311 is not set
+# ADSPRPC_DEBUG is not set
+# ADT7316 is not set
+ADXL345_ (is not set)
+  I2C
+  SPI
+# ADXRS450 is not set
+# AFE4403 is not set
+# AFE4404 is not set
+# AFFS_FS is not set
+# AFS_FS is not set
+AF_ (is not set)
+  KCM
+  RXRPC
+# AIX_PARTITION is not set
+# AK09911 is not set
+# AK8974 is not set
+# AK8975 is not set
+# AL3320A is not set
+ALTERA_ (is not set)
+  MBOX
+  MSGDMA
+  STAPL
+  TSE
+# ALX is not set
+# AM2315 is not set
+# AMBA_PL08X is not set
+# AMD8111_ETH is not set
+AMD_ (is not set)
+  PHY
+  XGBE
+# AMIGA_PARTITION is not set
+# APDS9300 is not set
+# APDS9802ALS is not set
+# APDS9960 is not set
+# APPLICOM is not set
+APQ_ (is not set)
+  GCC_8084
+  MMCC_8084
+# AQFWD is not set
+# AQUANTIA_PHY is not set
+# ARCNET is not set
+# AS3935 is not set
+# ASYNC_TX_DMA is not set
+# AT803X_PHY is not set
+# ATA is not set
+# ATALK is not set
+# ATARI_PARTITION is not set
+# ATA_OVER_ETH is not set
+# ATH5K_PCI is not set
+# ATH6KL is not set
+# ATH_DEBUG is not set
+# ATL1 is not set
+# ATL1C is not set
+# ATL1E is not set
+# ATL2 is not set
+# ATLAS_PH_SENSOR is not set
+# ATM is not set
+# ATMEL is not set
+# ATOMIC64_SELFTEST is not set
+# AURORA_NB8800 is not set
+# AUTOFS4_FS is not set
+# AUTOFS_FS is not set
+# AUXDISPLAY is not set
+# AX88796B_PHY is not set
+# B44 is not set
+# BACKTRACE_SELF_TEST is not set
+# BATMAN_ADV is not set
+# BCACHE is not set
+# BCM7XXX_PHY is not set
+# BCM87XX_PHY is not set
+# BCMA is not set
+# BCMGENET is not set
+# BCM_KONA_USB2_PHY is not set
+# BE2ISCSI is not set
+# BE2NET is not set
+# BEFS_FS is not set
+# BFS_FS is not set
+# BH1750 is not set
+# BH1780 is not set
+# BMA180 is not set
+# BMA220 is not set
+BMC150_ (is not set)
+  ACCEL
+  MAGN_
+    I2C
+    SPI
+# BME680 is not set
+# BMG160 is not set
+BMI160_ (is not set)
+  I2C
+  SPI
+# BMP280 is not set
+# BNA is not set
+# BNX2 is not set
+# BNX2X is not set
+# BNXT is not set
+# BOOT_PRINTK_DELAY is not set
+# BPFILTER is not set
+# BRCMFMAC is not set
+# BRCMSTB_GISB_ARB is not set
+# BROADCOM_PHY is not set
+BSD_ (is not set)
+  DISKLABEL
+  PROCESS_ACCT
+# BTRFS_FS is not set
+# BUG_ON_DATA_CORRUPTION is not set
+# C2PORT is not set
+# CAIF is not set
+# CAN is not set
+# CASSINI is not set
+# CB710_CORE is not set
+# CC10001_ADC is not set
+# CCS811 is not set
+# CDROM_PKTCDVD is not set
+CEPH_ (is not set)
+  FS
+  LIB
+# CFS_BANDWIDTH is not set
+CHARGER_ (is not set)
+  ADP5061
+  BQ2415X
+  BQ24190
+  BQ24257
+  BQ24735
+  BQ25890
+  DETECTOR_MAX14656
+  GPIO
+  ISP1704
+  LP8727
+  LTC3651
+  MANAGER
+  MAX8903
+  QCOM_SMBB
+  RT9455
+  SBS
+  SMB347
+# CHECKPOINT_RESTORE is not set
+CHELSIO_ (is not set)
+  T1
+  T3
+  T4
+  T4VF
+# CHROME_PLATFORMS is not set
+# CICADA_PHY is not set
+# CIFS is not set
+# CLEANCACHE is not set
+CLK_ (is not set)
+  HSDK
+  QORIQ
+CLOCK_ (is not set)
+  CPU_OSM_660
+  THERMAL
+# CM32181 is not set
+# CM3232 is not set
+# CM3323 is not set
+# CM3605 is not set
+# CM36651 is not set
+# CNIC is not set
+# CODA_FS is not set
+# COMEDI is not set
+# COMPILE_TEST is not set
+# CONNECTOR is not set
+# CORDIC is not set
+# CORE_DUMP_DEFAULT_ELF_HEADERS is not set
+# CORTINA_PHY is not set
+CPUFREQ_ (is not set)
+  DT
+  DUMMY
+# CRAMFS is not set
+# CRASH_DUMP is not set
+# CRC4 is not set
+# CRC64 is not set
+# CRC7 is not set
+# CUSE is not set
+# CXD2880_SPI_DRV is not set
+# CYPRESS_FIRMWARE is not set
+# DA280 is not set
+# DA311 is not set
+# DAVICOM_PHY is not set
+# DAX is not set
+# DCB is not set
+# DDR is not set
+# DECNET is not set
+# DEFERRED_STRUCT_PAGE_INIT is not set
+# DEVMEM is not set
+# DEVPORT is not set
+# DEVTMPFS is not set
+# DGNC is not set
+# DHT11 is not set
+# DL2K is not set
+# DLM is not set
+# DMADEVICES_DEBUG is not set
+# DMARD06 is not set
+# DMARD09 is not set
+# DMARD10 is not set
+# DMATEST is not set
+# DNET is not set
+# DNS_RESOLVER is not set
+# DP83822_PHY is not set
+# DP83848_PHY is not set
+# DP83867_PHY is not set
+# DP83TC811_PHY is not set
+# DPOT_DAC is not set
+# DS1682 is not set
+# DS1803 is not set
+# DS4424 is not set
+# DWC_XLGMAC is not set
+DW_ (is not set)
+  AXI_DMAC
+  DMAC
+  DMAC_PCI
+# DYNAMIC_DEBUG is not set
+# E100 is not set
+# E1000 is not set
+# E1000E is not set
+# ECHO is not set
+# ECM_IPA is not set
+EEPROM_ (is not set)
+  93CX6
+  93XX46
+  AT24
+  AT25
+  IDT_89HPESX
+  LEGACY
+  MAX6875
+# EFI is not set
+# EFS_FS is not set
+# ENA_ETHERNET is not set
+# ENC28J60 is not set
+# ENCLOSURE_SERVICES is not set
+# ENCRYPTED_KEYS is not set
+# ENCX24J600 is not set
+# ENIC is not set
+# ENVELOPE_DETECTOR is not set
+# EPIC100 is not set
+# EQUALIZER is not set
+# ET131X is not set
+# ETHOC is not set
+# EVM is not set
+# EXFAT_FS is not set
+# EXPORTFS_BLOCK_OPS is not set
+# EXT2_FS is not set
+# EXT3_FS is not set
+# EZCHIP_NPS_MANAGEMENT_ENET is not set
+# EZX_PCAP is not set
+# FAILOVER is not set
+# FANOTIFY is not set
+# FAULT_INJECTION is not set
+# FDDI is not set
+# FEALNX is not set
+# FHANDLE is not set
+# FIND_BIT_BENCHMARK is not set
+# FIREWIRE is not set
+# FIREWIRE_NOSY is not set
+FIRMWARE_ (is not set)
+  EDID
+  MEMMAP
+# FLATMEM_MANUAL is not set
+# FM10K is not set
+# FMC is not set
+# FORCEDETH is not set
+# FPGA is not set
+# FPR_FPC is not set
+# FRAMEBUFFER_CONSOLE is not set
+# FRONTSWAP is not set
+# FSCACHE is not set
+# FSI is not set
+FTRACE_ (is not set)
+  STARTUP_TEST
+  SYSCALLS
+# FUNCTION_TRACER is not set
+# FUSION is not set
+# GACT_PROB is not set
+# GAMEPORT is not set
+# GDB_SCRIPTS is not set
+# GEMINI_ETHERNET is not set
+# GENEVE is not set
+# GENWQE is not set
+# GFS2_FS is not set
+GKI_ (is not set)
+  HACKS_TO_FIX
+  HIDDEN_
+    CRYPTO_CONFIGS
+    DRM_CONFIGS
+    GPIO_CONFIGS
+    GPU_CONFIGS
+    IRQ_CONFIGS
+    REGMAP_CONFIGS
+    SND_
+      CONFIGS
+      SOC_CONFIGS
+    SOC_
+      BUS_CONFIGS
+      PM_CONFIGS
+    USB_CONFIGS
+    VIDEOBUF2_CONFIGS
+    VIRTUAL_CONFIGS
+  LEGACY_WEXT_ALLCONFIG
+# GLOB_SELFTEST is not set
+# GNSS is not set
+# GOLDFISH is not set
+# GOOGLE_FIRMWARE is not set
+# GP2AP020A00F is not set
+# GREYBUS is not set
+# GS_FPGABOOT is not set
+# GTP is not set
+# GUP_BENCHMARK is not set
+# HAMACHI is not set
+# HAMRADIO is not set
+# HAPPYMEAL is not set
+# HDC100X is not set
+# HEADERS_CHECK is not set
+# HERMES is not set
+# HFSPLUS_FS is not set
+# HFS_FS is not set
+# HI8435 is not set
+# HIBERNATION is not set
+# HIDRAW is not set
+# HINIC is not set
+# HIP04_ETH is not set
+# HIPPI is not set
+# HISI_FEMAC is not set
+# HIST_TRIGGERS is not set
+# HIX5HD2_GMAC is not set
+# HMC6352 is not set
+# HNS is not set
+# HNS3 is not set
+HNS_ (is not set)
+  DSAF
+  ENET
+# HOSTAP is not set
+# HP03 is not set
+# HP100 is not set
+# HP206C is not set
+# HPFS_FS is not set
+# HP_ILO is not set
+# HSI is not set
+# HSR is not set
+HTC_ (is not set)
+  I2CPLD
+  PASIC3
+# HTS221 is not set
+# HTU21 is not set
+# HUGETLBFS is not set
+# HVC_DCC is not set
+# HWLAT_TRACER is not set
+# HWMON_DEBUG_CHIP is not set
+# HX711 is not set
+# I40E is not set
+# I40EVF is not set
+# IAQCORE is not set
+# ICE is not set
+# ICNSS is not set
+# ICNSS2 is not set
+# ICPLUS_PHY is not set
+# ICS932S401 is not set
+# IDLE_PAGE_TRACKING is not set
+# IEEE802154 is not set
+# IFB is not set
+# IGB is not set
+# IGBVF is not set
+IIO_ (is not set)
+  BUFFER
+  CONFIGFS
+  CROS_EC_ACCEL_LEGACY
+  MUX
+  RESCALE
+  SSP_SENSORHUB
+  ST_
+    ACCEL_3AXIS
+    GYRO_3AXIS
+    LSM6DSX
+    MAGN_3AXIS
+    PRESS
+  SW_
+    DEVICE
+    TRIGGER
+  TRIGGER
+# IMA is not set
+# INA2XX_ADC is not set
+# INDIRECT_PIO is not set
+# INFINIBAND is not set
+INTEL_ (is not set)
+  IDMA64
+  TH
+  XWAY_PHY
+# INTERVAL_TREE_TEST is not set
+INV_ (is not set)
+  MPU6050_
+    I2C
+    SPI
+# IPA is not set
+# IPACK_BUS is not set
+# IPMI_HANDLER is not set
+IPQ_ (is not set)
+  GCC_
+    4019
+    806X
+    8074
+  LCC_806X
+# IPVLAN is not set
+# IPW2100 is not set
+# IPW2200 is not set
+# IRQSOFF_TRACER is not set
+ISCSI_ (is not set)
+  BOOT_SYSFS
+  TCP
+# ISDN is not set
+# ISL29003 is not set
+# ISL29020 is not set
+# ISL29125 is not set
+# ISL29501 is not set
+# ISO9660_FS is not set
+# ITG3200 is not set
+# IXGB is not set
+# IXGBE is not set
+# IXGBEVF is not set
+# JBD2_DEBUG is not set
+# JFS_FS is not set
+# JME is not set
+# JSA1212 is not set
+# JUMP_LABEL is not set
+# KARMA_PARTITION is not set
+# KASAN is not set
+# KCOV is not set
+# KEXEC is not set
+# KEY_DH_OPERATIONS is not set
+# KGDB is not set
+# KMX61 is not set
+# KPROBES is not set
+# KS7010 is not set
+# KS8842 is not set
+# KS8851 is not set
+# KS8851_MLL is not set
+# KSM is not set
+# KSZ884X_PCI is not set
+# KXCJK1013 is not set
+# KXSD9 is not set
+# LAN743X is not set
+# LAPB is not set
+# LATENCYTOP is not set
+# LATTICE_ECP3_CONFIG is not set
+# LDM_PARTITION is not set
+# LED_TRIGGER_PHY is not set
+LEGACY_ (is not set)
+  ENERGY_MODEL_DT
+  PTYS
+# LIBERTAS is not set
+# LIBNVDIMM is not set
+# LIDAR_LITE_V2 is not set
+# LIQUIDIO is not set
+# LIQUIDIO_VF is not set
+# LLC2 is not set
+# LMP91000 is not set
+# LOCALVERSION_AUTO is not set
+LPC_ (is not set)
+  ICH
+  SCH
+# LSI_ET1011C_PHY is not set
+# LTC2471 is not set
+# LTC2485 is not set
+# LTC2497 is not set
+# LTC2632 is not set
+# LTE_GDM724X is not set
+# LTR501 is not set
+# LV0104CS is not set
+# LWTUNNEL is not set
+# LXT_PHY is not set
+# M62332 is not set
+# MAC80211 is not set
+# MACB is not set
+# MACSEC is not set
+# MACVLAN is not set
+# MAC_PARTITION is not set
+# MAG3110 is not set
+# MAILBOX_TEST is not set
+# MANAGER_SBS is not set
+MARVELL_ (is not set)
+  10G_PHY
+  PHY
+# MAX1027 is not set
+# MAX11100 is not set
+# MAX1118 is not set
+# MAX1363 is not set
+# MAX30100 is not set
+# MAX30102 is not set
+# MAX44000 is not set
+# MAX517 is not set
+# MAX5481 is not set
+# MAX5487 is not set
+# MAX5821 is not set
+# MAX9611 is not set
+# MAXIM_THERMOCOUPLE is not set
+# MC3230 is not set
+# MCB is not set
+# MCP320X is not set
+# MCP3422 is not set
+# MCP4018 is not set
+# MCP4131 is not set
+# MCP4531 is not set
+# MCP4725 is not set
+# MCP4922 is not set
+MDM_ (is not set)
+  GCC_9615
+  LCC_9615
+# MDSS_PLL is not set
+MEGARAID_ (is not set)
+  LEGACY
+  NEWGEN
+  SAS
+# MEMORY is not set
+# MEMSTICK is not set
+# MEMTEST is not set
+MICREL_ (is not set)
+  KS8995MA
+  PHY
+# MICROSEMI_PHY is not set
+MINIX_ (is not set)
+  FS
+  SUBPARTITION
+# MLX4_EN is not set
+# MLX5_CORE is not set
+# MLX90614 is not set
+# MLX90632 is not set
+# MLXFW is not set
+# MLXSW_CORE is not set
+MMA7455_ (is not set)
+  I2C
+  SPI
+# MMA7660 is not set
+# MMA8452 is not set
+# MMA9551 is not set
+# MMA9553 is not set
+# MMC35240 is not set
+# MM_EVENT_STAT is not set
+# MOST is not set
+MPL115_ (is not set)
+  I2C
+  SPI
+# MPL3115 is not set
+# MPLS is not set
+# MPU3050_I2C is not set
+# MS5611 is not set
+# MS5637 is not set
+# MSMB_CAMERA is not set
+# MTD is not set
+# MTK_MMC is not set
+# MVMDIO is not set
+# MV_XOR_V2 is not set
+# MWIFIEX is not set
+# MXC4005 is not set
+# MXC6255 is not set
+# MYRI10GE is not set
+# NATIONAL_PHY is not set
+# NATSEMI is not set
+# NAU7802 is not set
+# NE2K_PCI is not set
+# NETCONSOLE is not set
+# NETLINK_DIAG is not set
+# NETXEN_NIC is not set
+# NFC is not set
+# NFP is not set
+# NFSD is not set
+# NFS_FS is not set
+# NILFS2_FS is not set
+# NIU is not set
+# NLMON is not set
+# NOTIFIER_ERROR_INJECTION is not set
+# NOZOMI is not set
+# NS83820 is not set
+# NTB is not set
+# NTFS_FS is not set
+# NUMA is not set
+# N_GSM is not set
+# OCFS2_FS is not set
+# OMFS_FS is not set
+# OPENVSWITCH is not set
+# OPT3001 is not set
+# ORANGEFS_FS is not set
+# OSF_PARTITION is not set
+# PA12203001 is not set
+# PACKET_DIAG is not set
+# PARAVIRT is not set
+# PARAVIRT_TIME_ACCOUNTING is not set
+# PARPORT is not set
+# PC104 is not set
+# PCIEPORTBUS is not set
+PCIE_ (is not set)
+  CADENCE_HOST
+  DW_PLAT_HOST
+  KIRIN
+  QCOM
+  XILINX
+# PCNET32 is not set
+# PDA_POWER is not set
+PERCPU_ (is not set)
+  STATS
+  TEST
+# PERSISTENT_KEYRINGS is not set
+# PHANTOM is not set
+# PHONET is not set
+# PI433 is not set
+PID_ (is not set)
+  IN_CONTEXTIDR
+  NS
+# PL320_MBOX is not set
+# PL330_DMA is not set
+# PLATFORM_MHU is not set
+# PMBUS is not set
+PMIC_ (is not set)
+  ADP5520
+  DA903X
+# POWERCAP is not set
+# PPPOE is not set
+PPS_ (is not set)
+  CLIENT_
+    GPIO
+    KTIMER
+    LDISC
+  DEBUG
+PREEMPTIRQ_ (is not set)
+  DELAY_TEST
+  EVENTS
+# PRISM2_USB is not set
+# PRISM54 is not set
+# PROFILE_ANNOTATED_BRANCHES is not set
+# PROVE_LOCKING is not set
+# PSAMPLE is not set
+PSI_ (is not set)
+  DEFAULT_DISABLED
+  FTRACE
+# PSTORE is not set
+# QCA7000_SPI is not set
+# QED is not set
+# QLA3XXX is not set
+# QLCNIC is not set
+# QLGE is not set
+QM_ (is not set)
+  DISPCC_SCUBA
+  GCC_SCUBA
+  GPUCC_SCUBA
+# QNX4FS_FS is not set
+# QNX6FS_FS is not set
+QORIQ_ (is not set)
+  CPUFREQ
+  THERMAL
+# QSEMI_PHY is not set
+# QTNFMAC_PEARL_PCIE is not set
+# R6040 is not set
+# R8169 is not set
+# R8188EU is not set
+# R8712U is not set
+# RAID_ATTRS is not set
+# RANDOM32_SELFTEST is not set
+# RANDOM_TRUST_BOOTLOADER is not set
+# RAW_DRIVER is not set
+# RBTREE_TEST is not set
+# RC_CORE is not set
+# RDS is not set
+# READABLE_ASM is not set
+# REALTEK_PHY is not set
+# REISERFS_FS is not set
+# RELAY is not set
+# REMOTEPROC is not set
+# RENESAS_PHY is not set
+# RFD77402 is not set
+# RMI4_CORE is not set
+# ROCKCHIP_PHY is not set
+# ROMFS_FS is not set
+# RPR0521 is not set
+# RTL8192U is not set
+# RTL8723BS is not set
+# RTLLIB is not set
+# RTS5208 is not set
+# S2IO is not set
+# SAMPLES is not set
+# SC92031 is not set
+# SCA3000 is not set
+# SDE_ROTATOR is not set
+# SDIO_UART is not set
+SDM_ (is not set)
+  CAMCC_LAGOON
+  DEBUGCC_LAGOON
+  DISPCC_
+    845
+    LAGOON
+  GCC_
+    660
+    845
+    LAGOON
+  GPUCC_
+    660
+    LAGOON
+  MMCC_660
+  NPUCC_LAGOON
+  VIDEOCC_
+    845
+    LAGOON
+# SD_ADC_MODULATOR is not set
+# SECONDARY_TRUSTED_KEYRING is not set
+# SECURE_TOUCH_SYNAPTICS_DSX is not set
+# SFC is not set
+# SFC_FALCON is not set
+# SGETMASK_SYSCALL is not set
+SGI_ (is not set)
+  IOC4
+  PARTITION
+# SHADOW_CALL_STACK is not set
+# SI1133 is not set
+# SI1145 is not set
+# SI7005 is not set
+# SI7020 is not set
+# SIGNED_PE_FILE_VERIFICATION is not set
+# SIMPLE_PM_BUS is not set
+# SIOX is not set
+# SIS190 is not set
+# SIS900 is not set
+# SKGE is not set
+# SLAB is not set
+# SLICOSS is not set
+# SLIP is not set
+# SLOB is not set
+# SMB1351_USB_CHARGER is not set
+# SMB1355_SLAVE_CHARGER is not set
+# SMB138X_CHARGER is not set
+# SMB1390_CHARGE_PUMP_PSY is not set
+# SMB1398_CHARGER is not set
+# SMC91X is not set
+# SMSC9420 is not set
+# SMSC_PHY is not set
+SMS_ (is not set)
+  SDIO_DRV
+  USB_DRV
+SM_ (is not set)
+  CAMCC_LITO
+  DEBUGCC_
+    BENGAL
+    LITO
+  DISPCC_
+    BENGAL
+    LITO
+  GCC_
+    BENGAL
+    LITO
+  GPUCC_
+    BENGAL
+    LITO
+  NPUCC_LITO
+  VIDEOCC_LITO
+# SOFTLOCKUP_DETECTOR is not set
+# SOLARIS_X86_PARTITION is not set
+# SONY_FF is not set
+# SPEAKUP is not set
+# SPECTRA_CAMERA is not set
+# SQUASHFS is not set
+# SRAM is not set
+# SRF04 is not set
+# SRF08 is not set
+# SSB is not set
+# STACK_TRACER is not set
+STAGING_ (is not set)
+  BOARD
+  GASKET_FRAMEWORK
+  MEDIA
+# STE10XP is not set
+# STK3310 is not set
+# STK8312 is not set
+# STK8BA50 is not set
+# STMMAC_ETH is not set
+STM_ (is not set)
+  DUMMY
+  SOURCE_
+    CONSOLE
+    HEARTBEAT
+# STRING_SELFTEST is not set
+# STRIP_ASM_SYMS is not set
+# ST_UVIS25 is not set
+# SUNDANCE is not set
+# SUNGEM is not set
+# SUN_PARTITION is not set
+# SX9500 is not set
+# SXGBE_ETH is not set
+# SYSCON_REBOOT_MODE is not set
+# SYSTEMPORT is not set
+# SYSV68_PARTITION is not set
+# SYSVIPC is not set
+# SYSV_FS is not set
+# T5403 is not set
+# TARGET_CORE is not set
+# TCG_TPM is not set
+# TCS3414 is not set
+# TCS3472 is not set
+# TEE is not set
+# TEHUTI is not set
+# TERANETICS_PHY is not set
+TEST_ (is not set)
+  ASYNC_DRIVER_PROBE
+  BITFIELD
+  BITMAP
+  BPF
+  FIRMWARE
+  HASH
+  HEXDUMP
+  IDA
+  KMOD
+  KSTRTOX
+  LIST_SORT
+  LKM
+  MEMINIT
+  OVERFLOW
+  POWER
+  PRINTF
+  RHASHTABLE
+  SORT
+  STACKINIT
+  STATIC_KEYS
+  STRING_HELPERS
+  SYSCTL
+  UDELAY
+  USER_COPY
+  UUID
+THUNDER_ (is not set)
+  NIC_
+    BGX
+    PF
+    RGX
+    VF
+# TIFM_CORE is not set
+# TIGON3 is not set
+# TIPC is not set
+TI_ (is not set)
+  ADC081C
+  ADC0832
+  ADC084S021
+  ADC108S102
+  ADC12138
+  ADC128S052
+  ADC161S626
+  ADS1015
+  ADS7950
+  ADS8688
+  CPSW_ALE
+  DAC082S085
+  DAC5571
+  ST
+  TLC4541
+# TLAN is not set
+# TLS is not set
+# TMP006 is not set
+# TMP007 is not set
+# TPL0102 is not set
+# TPS6105X is not set
+# TPS65010 is not set
+# TPS6507X is not set
+# TRACEPOINT_BENCHMARK is not set
+# TRACER_SNAPSHOT is not set
+# TRANSPARENT_HUGEPAGE is not set
+# TRIM_UNUSED_KSYMS is not set
+# TSL2583 is not set
+# TSL2772 is not set
+# TSL4531 is not set
+# TSPP is not set
+# TSYS01 is not set
+# TSYS02D is not set
+# TUN_VNET_CROSS_LE is not set
+# TWL4030_CORE is not set
+# TWL6040_CORE is not set
+TYPEC_ (is not set)
+  DP_ALTMODE
+  MUX_PI3USB30532
+  TCPM
+  TPS6598X
+  UCSI
+# TYPHOON is not set
+# UBSAN is not set
+# UCLAMP_TASK is not set
+# UDF_FS is not set
+# UFSHID_POC is not set
+# UFSRINGBUF is not set
+UIO_ (is not set)
+  AEC
+  CIF
+  DMEM_GENIRQ
+  MF624
+  MSM_SHAREDMEM
+  NETX
+  PCI_GENERIC
+  PDRV_GENIRQ
+  PRUSS
+  SERCOS3
+# ULTRIX_PARTITION is not set
+# UNICODE is not set
+# UNISYSSPAR is not set
+# UNIXWARE_DISKLABEL is not set
+# UNIX_DIAG is not set
+# UNMAP_KERNEL_AT_EL0 is not set
+# UNUSED_SYMBOLS is not set
+# US5182D is not set
+# USBIP_CORE is not set
+# USELIB is not set
+# USERFAULTFD is not set
+# USERIO is not set
+# USER_NS is not set
+# UWB is not set
+# U_SERIAL_CONSOLE is not set
+# VCNL4000 is not set
+# VEML6070 is not set
+# VEXPRESS_CONFIG is not set
+VF610_ (is not set)
+  ADC
+  DAC
+# VFIO is not set
+VIA_ (is not set)
+  RHINE
+  VELOCITY
+# VIRTUALIZATION is not set
+VIRT_ (is not set)
+  CPU_ACCOUNTING_GEN
+  DRIVERS
+  WIFI
+# VITESSE_PHY is not set
+# VL6180 is not set
+# VLAN_8021Q is not set
+# VME_BUS is not set
+# VMXNET3 is not set
+# VORTEX is not set
+# VSOCKETS is not set
+# VXFS_FS is not set
+# VXGE is not set
+# VXLAN is not set
+# VZ89X is not set
+# W1 is not set
+# WAN is not set
+# WARN_ALL_UNSEEDED_RANDOM is not set
+# WATCHDOG is not set
+WILC1000_ (is not set)
+  SDIO
+  SPI
+# WIMAX is not set
+WIZNET_ (is not set)
+  W5100
+  W5300
+WQ_ (is not set)
+  POWER_EFFICIENT_DEFAULT
+  WATCHDOG
+# WW_MUTEX_SELFTEST is not set
+# X25 is not set
+# XDP_SOCKETS is not set
+# XEN is not set
+# XFS_FS is not set
+XILINX_ (is not set)
+  DMA
+  GMII2RGMII
+  VCU
+  ZYNQMP_DMA
+# XILLYBUS is not set
+# XIL_AXIS_FIFO is not set
+# XZ_DEC is not set
+# YELLOWFIN is not set
+# ZBUD is not set
+# ZONE_DMA32 is not set
+# ZOPT2201 is not set
+# ZPA2326 is not set
+# ZPOOL is not set
+# ZX_TDM is not set
